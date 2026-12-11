@@ -1,0 +1,912 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Infant Mortality and GDP per Capita",
+  "description": "Approximate reconstruction from the user-supplied scatterplot image. 132 candidate visible point centers; original observation count, country identities and observation year are unknown. Overlapping dots cannot be reliably separated. GDP estimates rounded to nearest 100 and mortality to nearest 1 per 1,000.",
+  "usermeta": {
+    "dataStatus": "image-digitized estimates; not original data",
+    "candidatePointCount": 132,
+    "originalTitle": "Infant Mortality and GDP per Capita",
+    "originalXAxisTitle": "GDP per Capita, PPP (constant 2000 international $)",
+    "originalYAxisTitle": "Infant Mortality Rate (per 1,000 live births)",
+    "originalAnnotation": "GNQ",
+    "limitations": "Image does not identify the observation year or source dataset. Overlapping points can be missed, merged or split. Candidate centers must not be interpreted as an exact original sample count.",
+    "axisCalibration": {
+      "gdpZeroPixel": 147,
+      "gdp40000Pixel": 861,
+      "mortalityZeroPixel": 697.5,
+      "mortality200Pixel": 115.5
+    },
+    "preservedText": {
+      "title": "Infant Mortality and GDP per Capita",
+      "subtitle": [],
+      "footer": []
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "point_id": "estimate_001",
+        "gdp_per_capita_ppp": 300,
+        "infant_mortality_per_1000": 168,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_002",
+        "gdp_per_capita_ppp": 300,
+        "infant_mortality_per_1000": 105,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_003",
+        "gdp_per_capita_ppp": 400,
+        "infant_mortality_per_1000": 115,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_004",
+        "gdp_per_capita_ppp": 400,
+        "infant_mortality_per_1000": 118,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_005",
+        "gdp_per_capita_ppp": 600,
+        "infant_mortality_per_1000": 54,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_006",
+        "gdp_per_capita_ppp": 600,
+        "infant_mortality_per_1000": 160,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_007",
+        "gdp_per_capita_ppp": 600,
+        "infant_mortality_per_1000": 130,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_008",
+        "gdp_per_capita_ppp": 600,
+        "infant_mortality_per_1000": 81,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_009",
+        "gdp_per_capita_ppp": 700,
+        "infant_mortality_per_1000": 133,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_010",
+        "gdp_per_capita_ppp": 700,
+        "infant_mortality_per_1000": 125,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_011",
+        "gdp_per_capita_ppp": 700,
+        "infant_mortality_per_1000": 111,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_012",
+        "gdp_per_capita_ppp": 700,
+        "infant_mortality_per_1000": 85,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_013",
+        "gdp_per_capita_ppp": 700,
+        "infant_mortality_per_1000": 103,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_014",
+        "gdp_per_capita_ppp": 800,
+        "infant_mortality_per_1000": 96,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_015",
+        "gdp_per_capita_ppp": 900,
+        "infant_mortality_per_1000": 108,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_016",
+        "gdp_per_capita_ppp": 900,
+        "infant_mortality_per_1000": 77,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_017",
+        "gdp_per_capita_ppp": 1000,
+        "infant_mortality_per_1000": 119,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_018",
+        "gdp_per_capita_ppp": 1000,
+        "infant_mortality_per_1000": 116,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_019",
+        "gdp_per_capita_ppp": 1100,
+        "infant_mortality_per_1000": 86,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_020",
+        "gdp_per_capita_ppp": 1100,
+        "infant_mortality_per_1000": 28,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_021",
+        "gdp_per_capita_ppp": 1200,
+        "infant_mortality_per_1000": 70,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_022",
+        "gdp_per_capita_ppp": 1300,
+        "infant_mortality_per_1000": 60,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_023",
+        "gdp_per_capita_ppp": 1400,
+        "infant_mortality_per_1000": 116,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_024",
+        "gdp_per_capita_ppp": 1400,
+        "infant_mortality_per_1000": 81,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_025",
+        "gdp_per_capita_ppp": 1500,
+        "infant_mortality_per_1000": 91,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_026",
+        "gdp_per_capita_ppp": 1500,
+        "infant_mortality_per_1000": 55,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_027",
+        "gdp_per_capita_ppp": 1600,
+        "infant_mortality_per_1000": 85,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_028",
+        "gdp_per_capita_ppp": 1600,
+        "infant_mortality_per_1000": 65,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_029",
+        "gdp_per_capita_ppp": 1700,
+        "infant_mortality_per_1000": 96,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_030",
+        "gdp_per_capita_ppp": 1700,
+        "infant_mortality_per_1000": 22,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_031",
+        "gdp_per_capita_ppp": 1700,
+        "infant_mortality_per_1000": 94,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_032",
+        "gdp_per_capita_ppp": 1700,
+        "infant_mortality_per_1000": 42,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_033",
+        "gdp_per_capita_ppp": 1800,
+        "infant_mortality_per_1000": 103,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_034",
+        "gdp_per_capita_ppp": 1800,
+        "infant_mortality_per_1000": 82,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_035",
+        "gdp_per_capita_ppp": 1800,
+        "infant_mortality_per_1000": 155,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_036",
+        "gdp_per_capita_ppp": 1800,
+        "infant_mortality_per_1000": 113,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_037",
+        "gdp_per_capita_ppp": 1800,
+        "infant_mortality_per_1000": 63,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_038",
+        "gdp_per_capita_ppp": 1900,
+        "infant_mortality_per_1000": 24,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_039",
+        "gdp_per_capita_ppp": 2000,
+        "infant_mortality_per_1000": 76,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_040",
+        "gdp_per_capita_ppp": 2100,
+        "infant_mortality_per_1000": 71,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_041",
+        "gdp_per_capita_ppp": 2300,
+        "infant_mortality_per_1000": 60,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_042",
+        "gdp_per_capita_ppp": 2300,
+        "infant_mortality_per_1000": 34,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_043",
+        "gdp_per_capita_ppp": 2400,
+        "infant_mortality_per_1000": 69,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_044",
+        "gdp_per_capita_ppp": 2400,
+        "infant_mortality_per_1000": 73,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_045",
+        "gdp_per_capita_ppp": 2500,
+        "infant_mortality_per_1000": 78,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_046",
+        "gdp_per_capita_ppp": 3000,
+        "infant_mortality_per_1000": 36,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_047",
+        "gdp_per_capita_ppp": 3100,
+        "infant_mortality_per_1000": 28,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_048",
+        "gdp_per_capita_ppp": 3100,
+        "infant_mortality_per_1000": 20,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_049",
+        "gdp_per_capita_ppp": 3200,
+        "infant_mortality_per_1000": 33,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_050",
+        "gdp_per_capita_ppp": 3300,
+        "infant_mortality_per_1000": 41,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_051",
+        "gdp_per_capita_ppp": 3300,
+        "infant_mortality_per_1000": 17,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_052",
+        "gdp_per_capita_ppp": 3500,
+        "infant_mortality_per_1000": 78,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_053",
+        "gdp_per_capita_ppp": 3600,
+        "infant_mortality_per_1000": 23,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_054",
+        "gdp_per_capita_ppp": 3700,
+        "infant_mortality_per_1000": 32,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_055",
+        "gdp_per_capita_ppp": 3800,
+        "infant_mortality_per_1000": 26,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_056",
+        "gdp_per_capita_ppp": 3900,
+        "infant_mortality_per_1000": 40,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_057",
+        "gdp_per_capita_ppp": 3900,
+        "infant_mortality_per_1000": 56,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_058",
+        "gdp_per_capita_ppp": 4000,
+        "infant_mortality_per_1000": 30,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_059",
+        "gdp_per_capita_ppp": 4000,
+        "infant_mortality_per_1000": 18,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_060",
+        "gdp_per_capita_ppp": 4300,
+        "infant_mortality_per_1000": 99,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_061",
+        "gdp_per_capita_ppp": 4400,
+        "infant_mortality_per_1000": 64,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_062",
+        "gdp_per_capita_ppp": 4400,
+        "infant_mortality_per_1000": 30,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_063",
+        "gdp_per_capita_ppp": 4500,
+        "infant_mortality_per_1000": 35,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_064",
+        "gdp_per_capita_ppp": 4500,
+        "infant_mortality_per_1000": 27,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_065",
+        "gdp_per_capita_ppp": 4600,
+        "infant_mortality_per_1000": 32,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_066",
+        "gdp_per_capita_ppp": 4600,
+        "infant_mortality_per_1000": 15,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_067",
+        "gdp_per_capita_ppp": 4900,
+        "infant_mortality_per_1000": 19,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_068",
+        "gdp_per_capita_ppp": 5000,
+        "infant_mortality_per_1000": 22,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_069",
+        "gdp_per_capita_ppp": 5000,
+        "infant_mortality_per_1000": 16,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_070",
+        "gdp_per_capita_ppp": 5300,
+        "infant_mortality_per_1000": 38,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_071",
+        "gdp_per_capita_ppp": 5400,
+        "infant_mortality_per_1000": 18,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_072",
+        "gdp_per_capita_ppp": 5400,
+        "infant_mortality_per_1000": 22,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_073",
+        "gdp_per_capita_ppp": 5600,
+        "infant_mortality_per_1000": 35,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_074",
+        "gdp_per_capita_ppp": 5600,
+        "infant_mortality_per_1000": 16,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_075",
+        "gdp_per_capita_ppp": 5800,
+        "infant_mortality_per_1000": 20,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_076",
+        "gdp_per_capita_ppp": 6000,
+        "infant_mortality_per_1000": 61,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_077",
+        "gdp_per_capita_ppp": 6000,
+        "infant_mortality_per_1000": 51,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_078",
+        "gdp_per_capita_ppp": 6000,
+        "infant_mortality_per_1000": 34,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_079",
+        "gdp_per_capita_ppp": 6000,
+        "infant_mortality_per_1000": 14,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_080",
+        "gdp_per_capita_ppp": 6100,
+        "infant_mortality_per_1000": 39,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_081",
+        "gdp_per_capita_ppp": 6200,
+        "infant_mortality_per_1000": 23,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_082",
+        "gdp_per_capita_ppp": 6200,
+        "infant_mortality_per_1000": 18,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_083",
+        "gdp_per_capita_ppp": 6200,
+        "infant_mortality_per_1000": 26,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_084",
+        "gdp_per_capita_ppp": 6400,
+        "infant_mortality_per_1000": 13,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_085",
+        "gdp_per_capita_ppp": 7100,
+        "infant_mortality_per_1000": 19,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_086",
+        "gdp_per_capita_ppp": 7200,
+        "infant_mortality_per_1000": 36,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_087",
+        "gdp_per_capita_ppp": 7400,
+        "infant_mortality_per_1000": 75,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_088",
+        "gdp_per_capita_ppp": 7400,
+        "infant_mortality_per_1000": 22,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_089",
+        "gdp_per_capita_ppp": 7500,
+        "infant_mortality_per_1000": 11,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_090",
+        "gdp_per_capita_ppp": 8500,
+        "infant_mortality_per_1000": 10,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_091",
+        "gdp_per_capita_ppp": 8700,
+        "infant_mortality_per_1000": 17,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_092",
+        "gdp_per_capita_ppp": 8800,
+        "infant_mortality_per_1000": 26,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_093",
+        "gdp_per_capita_ppp": 8900,
+        "infant_mortality_per_1000": 8,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_094",
+        "gdp_per_capita_ppp": 9000,
+        "infant_mortality_per_1000": 12,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_095",
+        "gdp_per_capita_ppp": 9200,
+        "infant_mortality_per_1000": 51,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_096",
+        "gdp_per_capita_ppp": 9600,
+        "infant_mortality_per_1000": 18,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_097",
+        "gdp_per_capita_ppp": 9600,
+        "infant_mortality_per_1000": 14,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_098",
+        "gdp_per_capita_ppp": 10000,
+        "infant_mortality_per_1000": 9,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_099",
+        "gdp_per_capita_ppp": 11000,
+        "infant_mortality_per_1000": 22,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_100",
+        "gdp_per_capita_ppp": 11300,
+        "infant_mortality_per_1000": 9,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_101",
+        "gdp_per_capita_ppp": 12100,
+        "infant_mortality_per_1000": 18,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_102",
+        "gdp_per_capita_ppp": 12400,
+        "infant_mortality_per_1000": 25,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_103",
+        "gdp_per_capita_ppp": 12400,
+        "infant_mortality_per_1000": 13,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_104",
+        "gdp_per_capita_ppp": 12600,
+        "infant_mortality_per_1000": 10,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_105",
+        "gdp_per_capita_ppp": 13800,
+        "infant_mortality_per_1000": 5,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_106",
+        "gdp_per_capita_ppp": 15000,
+        "infant_mortality_per_1000": 104,
+        "annotation": "GNQ"
+      },
+      {
+        "point_id": "estimate_107",
+        "gdp_per_capita_ppp": 15000,
+        "infant_mortality_per_1000": 6,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_108",
+        "gdp_per_capita_ppp": 15100,
+        "infant_mortality_per_1000": 13,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_109",
+        "gdp_per_capita_ppp": 15600,
+        "infant_mortality_per_1000": 10,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_110",
+        "gdp_per_capita_ppp": 15700,
+        "infant_mortality_per_1000": 14,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_111",
+        "gdp_per_capita_ppp": 16500,
+        "infant_mortality_per_1000": 6,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_112",
+        "gdp_per_capita_ppp": 16600,
+        "infant_mortality_per_1000": 15,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_113",
+        "gdp_per_capita_ppp": 17100,
+        "infant_mortality_per_1000": 7,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_114",
+        "gdp_per_capita_ppp": 17800,
+        "infant_mortality_per_1000": 7,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_115",
+        "gdp_per_capita_ppp": 19800,
+        "infant_mortality_per_1000": 6,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_116",
+        "gdp_per_capita_ppp": 20100,
+        "infant_mortality_per_1000": 8,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_117",
+        "gdp_per_capita_ppp": 20500,
+        "infant_mortality_per_1000": 7,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_118",
+        "gdp_per_capita_ppp": 23400,
+        "infant_mortality_per_1000": 4,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_119",
+        "gdp_per_capita_ppp": 24300,
+        "infant_mortality_per_1000": 4,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_120",
+        "gdp_per_capita_ppp": 24500,
+        "infant_mortality_per_1000": 7,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_121",
+        "gdp_per_capita_ppp": 25000,
+        "infant_mortality_per_1000": 5,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_122",
+        "gdp_per_capita_ppp": 25800,
+        "infant_mortality_per_1000": 7,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_123",
+        "gdp_per_capita_ppp": 25900,
+        "infant_mortality_per_1000": 4,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_124",
+        "gdp_per_capita_ppp": 26300,
+        "infant_mortality_per_1000": 6,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_125",
+        "gdp_per_capita_ppp": 27100,
+        "infant_mortality_per_1000": 5,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_126",
+        "gdp_per_capita_ppp": 27800,
+        "infant_mortality_per_1000": 6,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_127",
+        "gdp_per_capita_ppp": 28300,
+        "infant_mortality_per_1000": 6,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_128",
+        "gdp_per_capita_ppp": 28600,
+        "infant_mortality_per_1000": 4,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_129",
+        "gdp_per_capita_ppp": 29200,
+        "infant_mortality_per_1000": 6,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_130",
+        "gdp_per_capita_ppp": 29900,
+        "infant_mortality_per_1000": 7,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_131",
+        "gdp_per_capita_ppp": 33900,
+        "infant_mortality_per_1000": 8,
+        "annotation": ""
+      },
+      {
+        "point_id": "estimate_132",
+        "gdp_per_capita_ppp": 35000,
+        "infant_mortality_per_1000": 5,
+        "annotation": ""
+      }
+    ]
+  },
+  "mark": {
+    "type": "point",
+    "filled": true,
+    "color": "black",
+    "size": 100
+  },
+  "encoding": {
+    "x": {
+      "field": "gdp_per_capita_ppp",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          0,
+          40000
+        ],
+        "zero": true,
+        "nice": false
+      },
+      "axis": {
+        "title": [
+          "GDP per Capita, PPP",
+          "(constant 2000 international $)"
+        ],
+        "values": [
+          0,
+          10000,
+          20000,
+          30000,
+          40000
+        ],
+        "tickCount": 5,
+        "format": "d",
+        "grid": false,
+        "labelOverlap": false,
+        "staggerLabels": true,
+        "ticks": true
+      }
+    },
+    "y": {
+      "field": "infant_mortality_per_1000",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          0,
+          200
+        ],
+        "zero": true,
+        "nice": false
+      },
+      "axis": {
+        "title": [
+          "Infant Mortality Rate",
+          "(per 1,000 live births)"
+        ],
+        "values": [
+          0,
+          50,
+          100,
+          150,
+          200
+        ],
+        "tickCount": 5,
+        "format": "d",
+        "grid": false,
+        "labelOverlap": false,
+        "ticks": true
+      }
+    },
+    "description": {
+      "field": "annotation",
+      "type": "nominal"
+    }
+  },
+  "config": {
+    "title": {
+      "limit": 0
+    },
+    "axis": {
+      "titleLimit": 0,
+      "labelLimit": 0
+    },
+    "padding": {
+      "top": 160,
+      "bottom": 100,
+      "left": 220,
+      "right": 160
+    },
+    "legend": {
+      "labelLimit": 0
+    }
+  }
+}

@@ -1,0 +1,619 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Rough estimates are that 12% of people donated to a political campaign in the past year.",
+  "description": "",
+  "mark": {
+    "type": "point",
+    "filled": true,
+    "shape": "circle",
+    "size": 400,
+    "stroke": "black",
+    "strokeWidth": 2.5,
+    "opacity": 1
+  },
+  "data": {
+    "values": [
+      {
+        "column": 0,
+        "row": 0,
+        "status": "Did not donate"
+      },
+      {
+        "column": 1,
+        "row": 0,
+        "status": "Did not donate"
+      },
+      {
+        "column": 2,
+        "row": 0,
+        "status": "Did not donate"
+      },
+      {
+        "column": 3,
+        "row": 0,
+        "status": "Did not donate"
+      },
+      {
+        "column": 4,
+        "row": 0,
+        "status": "Did not donate"
+      },
+      {
+        "column": 5,
+        "row": 0,
+        "status": "Did not donate"
+      },
+      {
+        "column": 6,
+        "row": 0,
+        "status": "Did not donate"
+      },
+      {
+        "column": 7,
+        "row": 0,
+        "status": "Did not donate"
+      },
+      {
+        "column": 8,
+        "row": 0,
+        "status": "Did not donate"
+      },
+      {
+        "column": 9,
+        "row": 0,
+        "status": "Did not donate"
+      },
+      {
+        "column": 0,
+        "row": 1,
+        "status": "Did not donate"
+      },
+      {
+        "column": 1,
+        "row": 1,
+        "status": "Did not donate"
+      },
+      {
+        "column": 2,
+        "row": 1,
+        "status": "Did not donate"
+      },
+      {
+        "column": 3,
+        "row": 1,
+        "status": "Did not donate"
+      },
+      {
+        "column": 4,
+        "row": 1,
+        "status": "Did not donate"
+      },
+      {
+        "column": 5,
+        "row": 1,
+        "status": "Did not donate"
+      },
+      {
+        "column": 6,
+        "row": 1,
+        "status": "Did not donate"
+      },
+      {
+        "column": 7,
+        "row": 1,
+        "status": "Did not donate"
+      },
+      {
+        "column": 8,
+        "row": 1,
+        "status": "Did not donate"
+      },
+      {
+        "column": 9,
+        "row": 1,
+        "status": "Did not donate"
+      },
+      {
+        "column": 0,
+        "row": 2,
+        "status": "Did not donate"
+      },
+      {
+        "column": 1,
+        "row": 2,
+        "status": "Did not donate"
+      },
+      {
+        "column": 2,
+        "row": 2,
+        "status": "Did not donate"
+      },
+      {
+        "column": 3,
+        "row": 2,
+        "status": "Did not donate"
+      },
+      {
+        "column": 4,
+        "row": 2,
+        "status": "Did not donate"
+      },
+      {
+        "column": 5,
+        "row": 2,
+        "status": "Did not donate"
+      },
+      {
+        "column": 6,
+        "row": 2,
+        "status": "Did not donate"
+      },
+      {
+        "column": 7,
+        "row": 2,
+        "status": "Did not donate"
+      },
+      {
+        "column": 8,
+        "row": 2,
+        "status": "Did not donate"
+      },
+      {
+        "column": 9,
+        "row": 2,
+        "status": "Did not donate"
+      },
+      {
+        "column": 0,
+        "row": 3,
+        "status": "Did not donate"
+      },
+      {
+        "column": 1,
+        "row": 3,
+        "status": "Did not donate"
+      },
+      {
+        "column": 2,
+        "row": 3,
+        "status": "Did not donate"
+      },
+      {
+        "column": 3,
+        "row": 3,
+        "status": "Did not donate"
+      },
+      {
+        "column": 4,
+        "row": 3,
+        "status": "Did not donate"
+      },
+      {
+        "column": 5,
+        "row": 3,
+        "status": "Did not donate"
+      },
+      {
+        "column": 6,
+        "row": 3,
+        "status": "Did not donate"
+      },
+      {
+        "column": 7,
+        "row": 3,
+        "status": "Did not donate"
+      },
+      {
+        "column": 8,
+        "row": 3,
+        "status": "Did not donate"
+      },
+      {
+        "column": 9,
+        "row": 3,
+        "status": "Did not donate"
+      },
+      {
+        "column": 0,
+        "row": 4,
+        "status": "Did not donate"
+      },
+      {
+        "column": 1,
+        "row": 4,
+        "status": "Did not donate"
+      },
+      {
+        "column": 2,
+        "row": 4,
+        "status": "Did not donate"
+      },
+      {
+        "column": 3,
+        "row": 4,
+        "status": "Did not donate"
+      },
+      {
+        "column": 4,
+        "row": 4,
+        "status": "Did not donate"
+      },
+      {
+        "column": 5,
+        "row": 4,
+        "status": "Did not donate"
+      },
+      {
+        "column": 6,
+        "row": 4,
+        "status": "Did not donate"
+      },
+      {
+        "column": 7,
+        "row": 4,
+        "status": "Did not donate"
+      },
+      {
+        "column": 8,
+        "row": 4,
+        "status": "Did not donate"
+      },
+      {
+        "column": 9,
+        "row": 4,
+        "status": "Did not donate"
+      },
+      {
+        "column": 0,
+        "row": 5,
+        "status": "Did not donate"
+      },
+      {
+        "column": 1,
+        "row": 5,
+        "status": "Did not donate"
+      },
+      {
+        "column": 2,
+        "row": 5,
+        "status": "Did not donate"
+      },
+      {
+        "column": 3,
+        "row": 5,
+        "status": "Did not donate"
+      },
+      {
+        "column": 4,
+        "row": 5,
+        "status": "Did not donate"
+      },
+      {
+        "column": 5,
+        "row": 5,
+        "status": "Did not donate"
+      },
+      {
+        "column": 6,
+        "row": 5,
+        "status": "Did not donate"
+      },
+      {
+        "column": 7,
+        "row": 5,
+        "status": "Did not donate"
+      },
+      {
+        "column": 8,
+        "row": 5,
+        "status": "Did not donate"
+      },
+      {
+        "column": 9,
+        "row": 5,
+        "status": "Did not donate"
+      },
+      {
+        "column": 0,
+        "row": 6,
+        "status": "Did not donate"
+      },
+      {
+        "column": 1,
+        "row": 6,
+        "status": "Did not donate"
+      },
+      {
+        "column": 2,
+        "row": 6,
+        "status": "Did not donate"
+      },
+      {
+        "column": 3,
+        "row": 6,
+        "status": "Did not donate"
+      },
+      {
+        "column": 4,
+        "row": 6,
+        "status": "Did not donate"
+      },
+      {
+        "column": 5,
+        "row": 6,
+        "status": "Did not donate"
+      },
+      {
+        "column": 6,
+        "row": 6,
+        "status": "Did not donate"
+      },
+      {
+        "column": 7,
+        "row": 6,
+        "status": "Did not donate"
+      },
+      {
+        "column": 8,
+        "row": 6,
+        "status": "Did not donate"
+      },
+      {
+        "column": 9,
+        "row": 6,
+        "status": "Did not donate"
+      },
+      {
+        "column": 0,
+        "row": 7,
+        "status": "Did not donate"
+      },
+      {
+        "column": 1,
+        "row": 7,
+        "status": "Did not donate"
+      },
+      {
+        "column": 2,
+        "row": 7,
+        "status": "Did not donate"
+      },
+      {
+        "column": 3,
+        "row": 7,
+        "status": "Did not donate"
+      },
+      {
+        "column": 4,
+        "row": 7,
+        "status": "Did not donate"
+      },
+      {
+        "column": 5,
+        "row": 7,
+        "status": "Did not donate"
+      },
+      {
+        "column": 6,
+        "row": 7,
+        "status": "Did not donate"
+      },
+      {
+        "column": 7,
+        "row": 7,
+        "status": "Did not donate"
+      },
+      {
+        "column": 8,
+        "row": 7,
+        "status": "Did not donate"
+      },
+      {
+        "column": 9,
+        "row": 7,
+        "status": "Did not donate"
+      },
+      {
+        "column": 0,
+        "row": 8,
+        "status": "Donated"
+      },
+      {
+        "column": 1,
+        "row": 8,
+        "status": "Donated"
+      },
+      {
+        "column": 2,
+        "row": 8,
+        "status": "Did not donate"
+      },
+      {
+        "column": 3,
+        "row": 8,
+        "status": "Did not donate"
+      },
+      {
+        "column": 4,
+        "row": 8,
+        "status": "Did not donate"
+      },
+      {
+        "column": 5,
+        "row": 8,
+        "status": "Did not donate"
+      },
+      {
+        "column": 6,
+        "row": 8,
+        "status": "Did not donate"
+      },
+      {
+        "column": 7,
+        "row": 8,
+        "status": "Did not donate"
+      },
+      {
+        "column": 8,
+        "row": 8,
+        "status": "Did not donate"
+      },
+      {
+        "column": 9,
+        "row": 8,
+        "status": "Did not donate"
+      },
+      {
+        "column": 0,
+        "row": 9,
+        "status": "Donated"
+      },
+      {
+        "column": 1,
+        "row": 9,
+        "status": "Donated"
+      },
+      {
+        "column": 2,
+        "row": 9,
+        "status": "Donated"
+      },
+      {
+        "column": 3,
+        "row": 9,
+        "status": "Donated"
+      },
+      {
+        "column": 4,
+        "row": 9,
+        "status": "Donated"
+      },
+      {
+        "column": 5,
+        "row": 9,
+        "status": "Donated"
+      },
+      {
+        "column": 6,
+        "row": 9,
+        "status": "Donated"
+      },
+      {
+        "column": 7,
+        "row": 9,
+        "status": "Donated"
+      },
+      {
+        "column": 8,
+        "row": 9,
+        "status": "Donated"
+      },
+      {
+        "column": 9,
+        "row": 9,
+        "status": "Donated"
+      }
+    ]
+  },
+  "encoding": {
+    "x": {
+      "field": "column",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          -0.5,
+          9.5
+        ],
+        "nice": false,
+        "zero": false
+      },
+      "axis": {
+        "title": null,
+        "values": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "tickCount": 10,
+        "labelOverlap": false,
+        "grid": false
+      }
+    },
+    "y": {
+      "field": "row",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          9.5,
+          -0.5
+        ],
+        "nice": false,
+        "zero": false
+      },
+      "axis": {
+        "title": null,
+        "values": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "tickCount": 10,
+        "labelOverlap": false,
+        "grid": false
+      }
+    },
+    "fill": {
+      "field": "status",
+      "type": "nominal",
+      "scale": {
+        "domain": [
+          "Donated",
+          "Did not donate"
+        ],
+        "range": [
+          "black",
+          "white"
+        ]
+      },
+      "legend": {
+        "title": null,
+        "symbolType": "circle",
+        "symbolSize": 400,
+        "symbolStrokeColor": "black",
+        "symbolStrokeWidth": 2.5,
+        "labelLimit": 0
+      }
+    }
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "legend": {
+      "labelLimit": 0
+    }
+  },
+  "usermeta": {
+    "preservedText": {
+      "title": "Rough estimates are that 12% of people donated to a political campaign in the past year.",
+      "subtitle": [],
+      "footer": []
+    },
+    "source": "Pew Research Center, as credited in the supplied image.",
+    "representation": "100 representative symbols, not individual survey records."
+  }
+}

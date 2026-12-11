@@ -1,0 +1,112 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Where Food Waste Happens",
+  "description": "Share of U.S. food waste by sector. In the U.S., households waste more than grocery stores and restaurants combined.",
+  "data": {
+    "values": [
+      {
+        "category": "Households (37 percent)",
+        "percent": 37,
+        "slice_order": 0
+      },
+      {
+        "category": "Farms (21 percent)",
+        "percent": 21,
+        "slice_order": 1
+      },
+      {
+        "category": "Manufacturers (14 percent)",
+        "percent": 14,
+        "slice_order": 2
+      },
+      {
+        "category": "Grocery stores and retailers (12 percent)",
+        "percent": 12,
+        "slice_order": 3
+      },
+      {
+        "category": "Restaurants (10 percent)",
+        "percent": 10,
+        "slice_order": 4
+      },
+      {
+        "category": "Health care, military, and other institutions (5 percent)",
+        "percent": 5,
+        "slice_order": 5
+      },
+      {
+        "category": "Other (1 percent)",
+        "percent": 1,
+        "slice_order": 6
+      }
+    ]
+  },
+  "mark": "arc",
+  "width": 500,
+  "height": 500,
+  "encoding": {
+    "theta": {
+      "field": "percent",
+      "type": "quantitative"
+    },
+    "texture": {
+      "field": "category",
+      "type": "nominal",
+      "scale": {
+        "domain": [
+          "Households (37 percent)",
+          "Farms (21 percent)",
+          "Manufacturers (14 percent)",
+          "Grocery stores and retailers (12 percent)",
+          "Restaurants (10 percent)",
+          "Health care, military, and other institutions (5 percent)",
+          "Other (1 percent)"
+        ],
+        "range": [
+          "solidGrayFill",
+          "diagonalLeftFill",
+          "horizontalFill",
+          "crossFill",
+          "verticalFill",
+          "dottedFill",
+          "noFill"
+        ]
+      },
+      "legend": {
+        "title": null,
+        "labelLimit": 0,
+        "orient": "bottom",
+        "columns": 1
+      }
+    },
+    "order": {
+      "field": "slice_order",
+      "type": "quantitative",
+      "sort": "ascending"
+    },
+    "description": {
+      "field": "category",
+      "type": "nominal"
+    }
+  },
+  "config": {
+    "legend": {
+      "labelLimit": 0
+    }
+  },
+  "usermeta": {
+    "preservedText": {
+      "title": "Where Food Waste Happens",
+      "subtitle": [
+        "In the U.S., households waste more than grocery stores and restaurants combined."
+      ],
+      "footer": [
+        "Source: ReFED"
+      ]
+    },
+    "dataSource": {
+      "credit": "ReFED",
+      "extraction": "Percentages transcribed from the supplied chart."
+    }
+  }
+}

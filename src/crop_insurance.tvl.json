@@ -1,0 +1,392 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Federal crop insurance premiums and subsidies",
+  "description": "Federal crop insurance premiums and subsidies by commodity year, 2000–2025. U.S. dollars (billion). Values from the supplied USDA spreadsheet.",
+  "data": {
+    "values": [
+      {
+        "year": 2000,
+        "series": "Total premium",
+        "billions": 2.540163689
+      },
+      {
+        "year": 2000,
+        "series": "Subsidy",
+        "billions": 0.95119172
+      },
+      {
+        "year": 2001,
+        "series": "Total premium",
+        "billions": 2.961847611
+      },
+      {
+        "year": 2001,
+        "series": "Subsidy",
+        "billions": 1.771322123
+      },
+      {
+        "year": 2002,
+        "series": "Total premium",
+        "billions": 2.915944057
+      },
+      {
+        "year": 2002,
+        "series": "Subsidy",
+        "billions": 1.741028146
+      },
+      {
+        "year": 2003,
+        "series": "Total premium",
+        "billions": 3.432628393
+      },
+      {
+        "year": 2003,
+        "series": "Subsidy",
+        "billions": 2.041751977
+      },
+      {
+        "year": 2004,
+        "series": "Total premium",
+        "billions": 4.195532799
+      },
+      {
+        "year": 2004,
+        "series": "Subsidy",
+        "billions": 2.473106833
+      },
+      {
+        "year": 2005,
+        "series": "Total premium",
+        "billions": 3.954297459
+      },
+      {
+        "year": 2005,
+        "series": "Subsidy",
+        "billions": 2.337389964
+      },
+      {
+        "year": 2006,
+        "series": "Total premium",
+        "billions": 4.584466423
+      },
+      {
+        "year": 2006,
+        "series": "Subsidy",
+        "billions": 2.682307794
+      },
+      {
+        "year": 2007,
+        "series": "Total premium",
+        "billions": 6.565323318
+      },
+      {
+        "year": 2007,
+        "series": "Subsidy",
+        "billions": 3.823518788
+      },
+      {
+        "year": 2008,
+        "series": "Total premium",
+        "billions": 9.85892434
+      },
+      {
+        "year": 2008,
+        "series": "Subsidy",
+        "billions": 5.691552149
+      },
+      {
+        "year": 2009,
+        "series": "Total premium",
+        "billions": 8.955615602
+      },
+      {
+        "year": 2009,
+        "series": "Subsidy",
+        "billions": 5.427777764
+      },
+      {
+        "year": 2010,
+        "series": "Total premium",
+        "billions": 7.601523353
+      },
+      {
+        "year": 2010,
+        "series": "Subsidy",
+        "billions": 4.712488291
+      },
+      {
+        "year": 2011,
+        "series": "Total premium",
+        "billions": 12.006389244
+      },
+      {
+        "year": 2011,
+        "series": "Subsidy",
+        "billions": 7.475166567
+      },
+      {
+        "year": 2012,
+        "series": "Total premium",
+        "billions": 11.146810392
+      },
+      {
+        "year": 2012,
+        "series": "Subsidy",
+        "billions": 6.989527712
+      },
+      {
+        "year": 2013,
+        "series": "Total premium",
+        "billions": 11.831722507
+      },
+      {
+        "year": 2013,
+        "series": "Subsidy",
+        "billions": 7.305602934
+      },
+      {
+        "year": 2014,
+        "series": "Total premium",
+        "billions": 10.095894858
+      },
+      {
+        "year": 2014,
+        "series": "Subsidy",
+        "billions": 6.221823543
+      },
+      {
+        "year": 2015,
+        "series": "Total premium",
+        "billions": 9.801522797
+      },
+      {
+        "year": 2015,
+        "series": "Subsidy",
+        "billions": 6.101188449
+      },
+      {
+        "year": 2016,
+        "series": "Total premium",
+        "billions": 9.344594263
+      },
+      {
+        "year": 2016,
+        "series": "Subsidy",
+        "billions": 5.870596796
+      },
+      {
+        "year": 2017,
+        "series": "Total premium",
+        "billions": 10.089584081
+      },
+      {
+        "year": 2017,
+        "series": "Subsidy",
+        "billions": 6.359557316
+      },
+      {
+        "year": 2018,
+        "series": "Total premium",
+        "billions": 9.909112396
+      },
+      {
+        "year": 2018,
+        "series": "Subsidy",
+        "billions": 6.269579743
+      },
+      {
+        "year": 2019,
+        "series": "Total premium",
+        "billions": 10.229546013
+      },
+      {
+        "year": 2019,
+        "series": "Subsidy",
+        "billions": 6.413247121
+      },
+      {
+        "year": 2020,
+        "series": "Total premium",
+        "billions": 10.371564846
+      },
+      {
+        "year": 2020,
+        "series": "Subsidy",
+        "billions": 6.451784064
+      },
+      {
+        "year": 2021,
+        "series": "Total premium",
+        "billions": 14.290605744
+      },
+      {
+        "year": 2021,
+        "series": "Subsidy",
+        "billions": 8.849066531
+      },
+      {
+        "year": 2022,
+        "series": "Total premium",
+        "billions": 19.239253088
+      },
+      {
+        "year": 2022,
+        "series": "Subsidy",
+        "billions": 11.982145027
+      },
+      {
+        "year": 2023,
+        "series": "Total premium",
+        "billions": 19.193008788
+      },
+      {
+        "year": 2023,
+        "series": "Subsidy",
+        "billions": 11.74850688
+      },
+      {
+        "year": 2024,
+        "series": "Total premium",
+        "billions": 17.304843126
+      },
+      {
+        "year": 2024,
+        "series": "Subsidy",
+        "billions": 10.427300252
+      },
+      {
+        "year": 2025,
+        "series": "Total premium",
+        "billions": 18.557729236
+      },
+      {
+        "year": 2025,
+        "series": "Subsidy",
+        "billions": 11.248486806
+      }
+    ]
+  },
+  "mark": "line",
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          2000,
+          2025
+        ],
+        "zero": false,
+        "nice": false
+      },
+      "axis": {
+        "title": "",
+        "format": "d",
+        "values": [
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "grid": false,
+        "tickCount": 26,
+        "staggerLabels": true,
+        "labelOverlap": false
+      }
+    },
+    "y": {
+      "field": "billions",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          0,
+          25
+        ],
+        "nice": false
+      },
+      "axis": {
+        "title": "U.S. dollars (billion)",
+        "values": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "format": ".0f",
+        "grid": true
+      }
+    },
+    "strokeDash": {
+      "field": "series",
+      "type": "nominal",
+      "sort": [
+        "Total premium",
+        "Subsidy"
+      ],
+      "scale": {
+        "domain": [
+          "Total premium",
+          "Subsidy"
+        ],
+        "range": [
+          "solid",
+          "dashed"
+        ]
+      },
+      "legend": {
+        "title": null,
+        "labelLimit": 0
+      }
+    },
+    "order": {
+      "field": "year",
+      "type": "quantitative"
+    }
+  },
+  "config": {
+    "legend": {
+      "labelLimit": 0
+    }
+  },
+  "usermeta": {
+    "preservedText": {
+      "title": "Federal crop insurance premiums and subsidies",
+      "subtitle": [],
+      "footer": [
+        "Note: Subsidy does not include state subsidies, additional subsidies, Emergency Financial Assistance Premium Discount.",
+        "Source: USDA, Economic Research Service using data from USDA, Risk Management Agency, Summary of Business App, as of February 26, 2026."
+      ]
+    },
+    "dataSource": {
+      "file": "federal-crop-insurance-premiums-and-subsidies.xlsx",
+      "sheet": "Premiums and subsidies",
+      "range": "A3:C28",
+      "units": "billions of U.S. dollars",
+      "extraction": "Exact spreadsheet numeric values; no image digitization or rounding."
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Adults who are able to pay current month's bills in full",
+  "description": "Percent of all adults able to pay their current month's bills in full, 2016–2022.",
+  "data": {
+    "values": [
+      {
+        "year": 2016,
+        "percent": 76
+      },
+      {
+        "year": 2017,
+        "percent": 78
+      },
+      {
+        "year": 2018,
+        "percent": 82
+      },
+      {
+        "year": 2019,
+        "percent": 84
+      },
+      {
+        "year": 2020,
+        "percent": 83
+      },
+      {
+        "year": 2021,
+        "percent": 86
+      },
+      {
+        "year": 2022,
+        "percent": 82
+      }
+    ]
+  },
+  "mark": {
+    "type": "line",
+    "point": {
+      "filled": true,
+      "size": 85
+    }
+  },
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          2016,
+          2022
+        ],
+        "zero": false,
+        "nice": false
+      },
+      "axis": {
+        "title": null,
+        "format": "d",
+        "values": [
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022
+        ],
+        "tickCount": 7,
+        "grid": false,
+        "labelOverlap": false
+      }
+    },
+    "y": {
+      "field": "percent",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          74,
+          88
+        ],
+        "zero": false,
+        "nice": false
+      },
+      "axis": {
+        "title": "Percent",
+        "format": "d",
+        "values": [
+          74,
+          76,
+          78,
+          80,
+          82,
+          84,
+          86,
+          88
+        ],
+        "grid": true
+      }
+    },
+    "order": {
+      "field": "year",
+      "type": "quantitative"
+    }
+  },
+  "usermeta": {
+    "preservedText": {
+      "title": "Adults who are able to pay current month's bills in full",
+      "subtitle": [
+        "All adults, 2016 to 2022",
+        "The original graphic shades the period from 2016 to 2018."
+      ],
+      "footer": []
+    },
+    "dataSource": {
+      "extraction": "Annual values read from the supplied chart."
+    }
+  }
+}

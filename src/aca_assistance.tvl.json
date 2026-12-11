@@ -1,0 +1,87 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "86.7% of people in ACA plans in 2026 received financial assistance.",
+  "description": "Share of qualified health plan enrollees receiving financial assistance through APTC and/or cost-sharing reductions. Source: supplied USAFacts CSV and chart, crediting CMS & ASPE and the US Census Bureau.",
+  "data": {
+    "values": [
+      {
+        "status": "Receiving financial assistance",
+        "share": 0.8674430609151583,
+        "slice_order": 1
+      },
+      {
+        "status": "Not receiving financial assistance",
+        "share": 0.13255693908484165,
+        "slice_order": 0
+      }
+    ]
+  },
+  "mark": "arc",
+  "width": 500,
+  "height": 500,
+  "encoding": {
+    "theta": {
+      "field": "share",
+      "type": "quantitative"
+    },
+    "texture": {
+      "field": "status",
+      "type": "nominal",
+      "scale": {
+        "range": [
+          "solidGrayFill",
+          "diagonalLeftFill"
+        ],
+        "domain": [
+          "Receiving financial assistance",
+          "Not receiving financial assistance"
+        ]
+      },
+      "legend": {
+        "title": null,
+        "labelLimit": 0
+      }
+    },
+    "order": {
+      "field": "slice_order",
+      "type": "quantitative",
+      "sort": "ascending"
+    },
+    "description": {
+      "field": "status",
+      "type": "nominal"
+    }
+  },
+  "usermeta": {
+    "preservedText": {
+      "title": "86.7% of people in ACA plans in 2026 received financial assistance.",
+      "subtitle": [
+        "Percentage of people enrolled in qualified health plans receiving APTC and/or CSRs"
+      ],
+      "footer": [
+        "Financial assistance is referring to the Advanced Premium Tax Credit and cost-sharing reductions.",
+        "Source: CMS & ASPE, US Census Bureau",
+        "USAFacts"
+      ]
+    },
+    "slicePercentLabels": [
+      {
+        "status": "Receiving financial assistance",
+        "text": "86.7%",
+        "share": 0.8674430609151583,
+        "order": 1
+      },
+      {
+        "status": "Not receiving financial assistance",
+        "text": "13.3%",
+        "share": 0.13255693908484165,
+        "order": 0
+      }
+    ]
+  },
+  "config": {
+    "legend": {
+      "labelLimit": 0
+    }
+  }
+}

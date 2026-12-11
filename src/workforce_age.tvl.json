@@ -1,0 +1,509 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "The 60+ population is making up a growing proportion of the workforce",
+  "description": "Percent share of the total labor force by age, 1980–2019. Compares ages 55 and over with ages 60 and over.",
+  "data": {
+    "values": [
+      {
+        "year": 1980,
+        "series": "Ages 55 and over",
+        "percent": 14.063026
+      },
+      {
+        "year": 1980,
+        "series": "Ages 60 and over",
+        "percent": 7.154479147
+      },
+      {
+        "year": 1981,
+        "series": "Ages 55 and over",
+        "percent": 13.81337996
+      },
+      {
+        "year": 1981,
+        "series": "Ages 60 and over",
+        "percent": 6.998251587
+      },
+      {
+        "year": 1982,
+        "series": "Ages 55 and over",
+        "percent": 13.69460274
+      },
+      {
+        "year": 1982,
+        "series": "Ages 60 and over",
+        "percent": 6.961634786
+      },
+      {
+        "year": 1983,
+        "series": "Ages 55 and over",
+        "percent": 13.47557149
+      },
+      {
+        "year": 1983,
+        "series": "Ages 60 and over",
+        "percent": 6.96458987
+      },
+      {
+        "year": 1984,
+        "series": "Ages 55 and over",
+        "percent": 13.11738181
+      },
+      {
+        "year": 1984,
+        "series": "Ages 60 and over",
+        "percent": 6.740118368
+      },
+      {
+        "year": 1985,
+        "series": "Ages 55 and over",
+        "percent": 12.90305818
+      },
+      {
+        "year": 1985,
+        "series": "Ages 60 and over",
+        "percent": 6.63254259
+      },
+      {
+        "year": 1986,
+        "series": "Ages 55 and over",
+        "percent": 12.64830185
+      },
+      {
+        "year": 1986,
+        "series": "Ages 60 and over",
+        "percent": 6.535465146
+      },
+      {
+        "year": 1987,
+        "series": "Ages 55 and over",
+        "percent": 12.51074125
+      },
+      {
+        "year": 1987,
+        "series": "Ages 60 and over",
+        "percent": 6.500646561
+      },
+      {
+        "year": 1988,
+        "series": "Ages 55 and over",
+        "percent": 12.40414567
+      },
+      {
+        "year": 1988,
+        "series": "Ages 60 and over",
+        "percent": 6.551381206
+      },
+      {
+        "year": 1989,
+        "series": "Ages 55 and over",
+        "percent": 12.37032672
+      },
+      {
+        "year": 1989,
+        "series": "Ages 60 and over",
+        "percent": 6.648152484
+      },
+      {
+        "year": 1990,
+        "series": "Ages 55 and over",
+        "percent": 11.94055944
+      },
+      {
+        "year": 1990,
+        "series": "Ages 60 and over",
+        "percent": 6.45581691
+      },
+      {
+        "year": 1991,
+        "series": "Ages 55 and over",
+        "percent": 11.78272363
+      },
+      {
+        "year": 1991,
+        "series": "Ages 60 and over",
+        "percent": 6.343691134
+      },
+      {
+        "year": 1992,
+        "series": "Ages 55 and over",
+        "percent": 11.75598142
+      },
+      {
+        "year": 1992,
+        "series": "Ages 60 and over",
+        "percent": 6.315912728
+      },
+      {
+        "year": 1993,
+        "series": "Ages 55 and over",
+        "percent": 11.63931889
+      },
+      {
+        "year": 1993,
+        "series": "Ages 60 and over",
+        "percent": 6.167182663
+      },
+      {
+        "year": 1994,
+        "series": "Ages 55 and over",
+        "percent": 11.86286778
+      },
+      {
+        "year": 1994,
+        "series": "Ages 60 and over",
+        "percent": 6.307227445
+      },
+      {
+        "year": 1995,
+        "series": "Ages 55 and over",
+        "percent": 11.85149353
+      },
+      {
+        "year": 1995,
+        "series": "Ages 60 and over",
+        "percent": 6.239418309
+      },
+      {
+        "year": 1996,
+        "series": "Ages 55 and over",
+        "percent": 11.92596851
+      },
+      {
+        "year": 1996,
+        "series": "Ages 60 and over",
+        "percent": 6.208611126
+      },
+      {
+        "year": 1997,
+        "series": "Ages 55 and over",
+        "percent": 12.14480143
+      },
+      {
+        "year": 1997,
+        "series": "Ages 60 and over",
+        "percent": 6.23858192
+      },
+      {
+        "year": 1998,
+        "series": "Ages 55 and over",
+        "percent": 12.39313446
+      },
+      {
+        "year": 1998,
+        "series": "Ages 60 and over",
+        "percent": 6.223442505
+      },
+      {
+        "year": 1999,
+        "series": "Ages 55 and over",
+        "percent": 12.6908616
+      },
+      {
+        "year": 1999,
+        "series": "Ages 60 and over",
+        "percent": 6.308478273
+      },
+      {
+        "year": 2000,
+        "series": "Ages 55 and over",
+        "percent": 13.09272494
+      },
+      {
+        "year": 2000,
+        "series": "Ages 60 and over",
+        "percent": 6.59405399
+      },
+      {
+        "year": 2001,
+        "series": "Ages 55 and over",
+        "percent": 13.55629148
+      },
+      {
+        "year": 2001,
+        "series": "Ages 60 and over",
+        "percent": 6.813280087
+      },
+      {
+        "year": 2002,
+        "series": "Ages 55 and over",
+        "percent": 14.34320703
+      },
+      {
+        "year": 2002,
+        "series": "Ages 60 and over",
+        "percent": 7.074270173
+      },
+      {
+        "year": 2003,
+        "series": "Ages 55 and over",
+        "percent": 15.08702478
+      },
+      {
+        "year": 2003,
+        "series": "Ages 60 and over",
+        "percent": 7.482083134
+      },
+      {
+        "year": 2004,
+        "series": "Ages 55 and over",
+        "percent": 15.61115596
+      },
+      {
+        "year": 2004,
+        "series": "Ages 60 and over",
+        "percent": 7.73943189
+      },
+      {
+        "year": 2005,
+        "series": "Ages 55 and over",
+        "percent": 16.24497723
+      },
+      {
+        "year": 2005,
+        "series": "Ages 60 and over",
+        "percent": 8.015671042
+      },
+      {
+        "year": 2006,
+        "series": "Ages 55 and over",
+        "percent": 16.81855403
+      },
+      {
+        "year": 2006,
+        "series": "Ages 60 and over",
+        "percent": 8.269936868
+      },
+      {
+        "year": 2007,
+        "series": "Ages 55 and over",
+        "percent": 17.34150101
+      },
+      {
+        "year": 2007,
+        "series": "Ages 60 and over",
+        "percent": 8.783730833
+      },
+      {
+        "year": 2008,
+        "series": "Ages 55 and over",
+        "percent": 18.05596064
+      },
+      {
+        "year": 2008,
+        "series": "Ages 60 and over",
+        "percent": 9.318996416
+      },
+      {
+        "year": 2009,
+        "series": "Ages 55 and over",
+        "percent": 18.83977112
+      },
+      {
+        "year": 2009,
+        "series": "Ages 60 and over",
+        "percent": 9.886987323
+      },
+      {
+        "year": 2010,
+        "series": "Ages 55 and over",
+        "percent": 19.50366823
+      },
+      {
+        "year": 2010,
+        "series": "Ages 60 and over",
+        "percent": 10.31197811
+      },
+      {
+        "year": 2011,
+        "series": "Ages 55 and over",
+        "percent": 20.09933796
+      },
+      {
+        "year": 2011,
+        "series": "Ages 60 and over",
+        "percent": 10.77484914
+      },
+      {
+        "year": 2012,
+        "series": "Ages 55 and over",
+        "percent": 20.93047266
+      },
+      {
+        "year": 2012,
+        "series": "Ages 60 and over",
+        "percent": 11.31085659
+      },
+      {
+        "year": 2013,
+        "series": "Ages 55 and over",
+        "percent": 21.38632722
+      },
+      {
+        "year": 2013,
+        "series": "Ages 60 and over",
+        "percent": 11.60957339
+      },
+      {
+        "year": 2014,
+        "series": "Ages 55 and over",
+        "percent": 21.7159862
+      },
+      {
+        "year": 2014,
+        "series": "Ages 60 and over",
+        "percent": 11.98868665
+      },
+      {
+        "year": 2015,
+        "series": "Ages 55 and over",
+        "percent": 22.11862789
+      },
+      {
+        "year": 2015,
+        "series": "Ages 60 and over",
+        "percent": 12.32100808
+      },
+      {
+        "year": 2016,
+        "series": "Ages 55 and over",
+        "percent": 22.44969753
+      },
+      {
+        "year": 2016,
+        "series": "Ages 60 and over",
+        "percent": 12.65995339
+      },
+      {
+        "year": 2017,
+        "series": "Ages 55 and over",
+        "percent": 22.75199601
+      },
+      {
+        "year": 2017,
+        "series": "Ages 60 and over",
+        "percent": 13.00586327
+      },
+      {
+        "year": 2018,
+        "series": "Ages 55 and over",
+        "percent": 23.06709857
+      },
+      {
+        "year": 2018,
+        "series": "Ages 60 and over",
+        "percent": 13.39318217
+      },
+      {
+        "year": 2019,
+        "series": "Ages 55 and over",
+        "percent": 23.39931148
+      },
+      {
+        "year": 2019,
+        "series": "Ages 60 and over",
+        "percent": 13.76430087
+      }
+    ]
+  },
+  "mark": "line",
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          1980,
+          2019
+        ],
+        "zero": false,
+        "nice": false
+      },
+      "axis": {
+        "title": null,
+        "format": "d",
+        "values": [
+          1980,
+          1985,
+          1990,
+          1995,
+          2000,
+          2005,
+          2010,
+          2015
+        ],
+        "grid": false,
+        "labelOverlap": false
+      }
+    },
+    "y": {
+      "field": "percent",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          0,
+          24
+        ],
+        "nice": false
+      },
+      "axis": {
+        "title": null,
+        "values": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "format": ".0f",
+        "grid": true
+      }
+    },
+    "strokeDash": {
+      "field": "series",
+      "type": "nominal",
+      "sort": [
+        "Ages 55 and over",
+        "Ages 60 and over"
+      ],
+      "scale": {
+        "domain": [
+          "Ages 55 and over",
+          "Ages 60 and over"
+        ],
+        "range": [
+          "solid",
+          "dashed"
+        ]
+      },
+      "legend": {
+        "title": null,
+        "labelLimit": 0
+      }
+    },
+    "order": {
+      "field": "year",
+      "type": "quantitative"
+    }
+  },
+  "config": {
+    "legend": {
+      "labelLimit": 0
+    }
+  },
+  "usermeta": {
+    "preservedText": {
+      "title": "The 60+ population is making up a growing proportion of the workforce",
+      "subtitle": [
+        "Percent share of the total labor force by age, 1980–2019"
+      ],
+      "footer": []
+    },
+    "dataSource": {
+      "file": "data-2dFjg.csv",
+      "units": "percent of the total labor force"
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Across All Income Levels, White People Have Better-Funded Retirement Accounts Than Their Black Counterparts",
+  "data": {
+    "values": [
+      {
+        "income": "Highest-income quintile",
+        "workers": "White workers",
+        "dollars": 291331
+      },
+      {
+        "income": "Highest-income quintile",
+        "workers": "Black workers",
+        "dollars": 139839
+      },
+      {
+        "income": "Middle-income quintile",
+        "workers": "White workers",
+        "dollars": 93226
+      },
+      {
+        "income": "Middle-income quintile",
+        "workers": "Black workers",
+        "dollars": 34960
+      },
+      {
+        "income": "Lowest-income quintile",
+        "workers": "White workers",
+        "dollars": 57101
+      },
+      {
+        "income": "Lowest-income quintile",
+        "workers": "Black workers",
+        "dollars": 12819
+      }
+    ]
+  },
+  "mark": "bar",
+  "encoding": {
+    "y": {
+      "field": "income",
+      "type": "nominal",
+      "sort": [
+        "Highest-income quintile",
+        "Middle-income quintile",
+        "Lowest-income quintile"
+      ],
+      "axis": {
+        "title": null,
+        "labelLimit": 0,
+        "labelOverlap": false,
+        "ticks": false,
+        "grid": false
+      }
+    },
+    "x": {
+      "field": "dollars",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          0,
+          300000
+        ],
+        "nice": false
+      },
+      "axis": {
+        "title": null,
+        "tickCount": 5,
+        "format": "d",
+        "grid": false
+      }
+    },
+    "yOffset": {
+      "field": "workers",
+      "sort": [
+        "White workers",
+        "Black workers"
+      ]
+    },
+    "texture": {
+      "field": "workers",
+      "type": "nominal",
+      "scale": {
+        "domain": [
+          "White workers",
+          "Black workers"
+        ],
+        "range": [
+          "solidGrayFill",
+          "diagonalLeftFill"
+        ]
+      },
+      "legend": {
+        "title": null,
+        "labelLimit": 0
+      }
+    }
+  },
+  "usermeta": {
+    "preservedText": {
+      "title": "Across All Income Levels, White People Have Better-Funded Retirement Accounts Than Their Black Counterparts",
+      "subtitle": [
+        "Median value of retirement accounts for savers ages 51-64"
+      ],
+      "footer": []
+    },
+    "barValueLabels": [
+      {
+        "income": "Highest-income quintile",
+        "workers": "White workers",
+        "dollars": 291331
+      },
+      {
+        "income": "Highest-income quintile",
+        "workers": "Black workers",
+        "dollars": 139839
+      },
+      {
+        "income": "Middle-income quintile",
+        "workers": "White workers",
+        "dollars": 93226
+      },
+      {
+        "income": "Middle-income quintile",
+        "workers": "Black workers",
+        "dollars": 34960
+      },
+      {
+        "income": "Lowest-income quintile",
+        "workers": "White workers",
+        "dollars": 57101
+      },
+      {
+        "income": "Lowest-income quintile",
+        "workers": "Black workers",
+        "dollars": 12819
+      }
+    ],
+    "dataSource": "Exact dollar amounts transcribed from the supplied image."
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Youth With Developmental Disabilities or Mental Health Conditions Disproportionately Terminated From SSI",
+  "description": "Youth SSI outcomes. Counts are approximate estimates from the supplied screenshot.",
+  "data": {
+    "values": [
+      {
+        "condition": "Developmental disabilities or mental health conditions",
+        "status": "Continued",
+        "youth": 94000,
+        "stackOrder": 1
+      },
+      {
+        "condition": "Developmental disabilities or mental health conditions",
+        "status": "Terminated",
+        "youth": 92000,
+        "stackOrder": 0
+      },
+      {
+        "condition": "Intellectual disabilities",
+        "status": "Continued",
+        "youth": 178000,
+        "stackOrder": 1
+      },
+      {
+        "condition": "Intellectual disabilities",
+        "status": "Terminated",
+        "youth": 70000,
+        "stackOrder": 0
+      },
+      {
+        "condition": "Physical disabilities",
+        "status": "Continued",
+        "youth": 108000,
+        "stackOrder": 1
+      },
+      {
+        "condition": "Physical disabilities",
+        "status": "Terminated",
+        "youth": 37000,
+        "stackOrder": 0
+      }
+    ]
+  },
+  "mark": "bar",
+  "encoding": {
+    "x": {
+      "field": "condition",
+      "type": "nominal",
+      "sort": [
+        "Developmental disabilities or mental health conditions",
+        "Intellectual disabilities",
+        "Physical disabilities"
+      ],
+      "axis": {
+        "title": null,
+        "labelLimit": 0,
+        "staggerLabels": false
+      }
+    },
+    "y": {
+      "field": "youth",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          0,
+          250000
+        ],
+        "nice": false
+      },
+      "axis": {
+        "title": "Youth",
+        "values": [
+          0,
+          50000,
+          100000,
+          150000,
+          200000,
+          250000
+        ],
+        "format": ",.0f",
+        "grid": true
+      }
+    },
+    "order": {
+      "field": "stackOrder",
+      "type": "quantitative",
+      "sort": "descending"
+    },
+    "texture": {
+      "field": "status",
+      "type": "nominal",
+      "scale": {
+        "domain": [
+          "Continued",
+          "Terminated"
+        ],
+        "range": [
+          "solidGrayFill",
+          "diagonalRightFill"
+        ]
+      },
+      "legend": {
+        "title": null,
+        "labelLimit": 0
+      }
+    }
+  },
+  "config": {
+    "legend": {
+      "labelLimit": 0
+    }
+  },
+  "usermeta": {
+    "preservedText": {
+      "title": "Youth With Developmental Disabilities or Mental Health Conditions Disproportionately Terminated From SSI",
+      "subtitle": [
+        ""
+      ],
+      "footer": []
+    },
+    "dataSource": {
+      "extraction": "Estimated from bar heights in the user-supplied screenshot; exact source values were not provided."
+    }
+  }
+}

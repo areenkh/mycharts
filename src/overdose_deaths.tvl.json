@@ -1,0 +1,440 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Overdose death rates in America",
+  "description": "Approximate reconstruction of the supplied Business Insider graphic. The vertical scale shows deaths in thousands. The marijuana series is shown at zero in the source graphic.",
+  "usermeta": {
+    "dataStatus": "reconstructed_from_image; approximate",
+    "preservedText": {
+      "title": "Overdose death rates in America",
+      "subtitle": [
+        "Deaths in thousands, 1999 to 2014 (approximate).",
+        "All underlying causes of death."
+      ],
+      "footer": [
+        "Includes deaths from unintentional drug poisoning, suicide drug poisoning, homicide drug poisoning or drug poisoning of undetermined intent.",
+        "Graphic: Business Insider. Sources credited: wonder.cdc.gov and drugabuse.gov."
+      ]
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "year": 1999,
+        "series": "Opioid pain relievers",
+        "deaths_thousands": 4.0
+      },
+      {
+        "year": 2000,
+        "series": "Opioid pain relievers",
+        "deaths_thousands": 4.4
+      },
+      {
+        "year": 2001,
+        "series": "Opioid pain relievers",
+        "deaths_thousands": 5.5
+      },
+      {
+        "year": 2002,
+        "series": "Opioid pain relievers",
+        "deaths_thousands": 7.5
+      },
+      {
+        "year": 2003,
+        "series": "Opioid pain relievers",
+        "deaths_thousands": 8.5
+      },
+      {
+        "year": 2004,
+        "series": "Opioid pain relievers",
+        "deaths_thousands": 9.9
+      },
+      {
+        "year": 2005,
+        "series": "Opioid pain relievers",
+        "deaths_thousands": 10.9
+      },
+      {
+        "year": 2006,
+        "series": "Opioid pain relievers",
+        "deaths_thousands": 13.7
+      },
+      {
+        "year": 2007,
+        "series": "Opioid pain relievers",
+        "deaths_thousands": 14.4
+      },
+      {
+        "year": 2008,
+        "series": "Opioid pain relievers",
+        "deaths_thousands": 14.8
+      },
+      {
+        "year": 2009,
+        "series": "Opioid pain relievers",
+        "deaths_thousands": 15.6
+      },
+      {
+        "year": 2010,
+        "series": "Opioid pain relievers",
+        "deaths_thousands": 16.6
+      },
+      {
+        "year": 2011,
+        "series": "Opioid pain relievers",
+        "deaths_thousands": 16.9
+      },
+      {
+        "year": 2012,
+        "series": "Opioid pain relievers",
+        "deaths_thousands": 16.0
+      },
+      {
+        "year": 2013,
+        "series": "Opioid pain relievers",
+        "deaths_thousands": 16.3
+      },
+      {
+        "year": 2014,
+        "series": "Opioid pain relievers",
+        "deaths_thousands": 17.1
+      },
+      {
+        "year": 1999,
+        "series": "Heroin",
+        "deaths_thousands": 2.0
+      },
+      {
+        "year": 2000,
+        "series": "Heroin",
+        "deaths_thousands": 1.8
+      },
+      {
+        "year": 2001,
+        "series": "Heroin",
+        "deaths_thousands": 1.8
+      },
+      {
+        "year": 2002,
+        "series": "Heroin",
+        "deaths_thousands": 2.1
+      },
+      {
+        "year": 2003,
+        "series": "Heroin",
+        "deaths_thousands": 2.1
+      },
+      {
+        "year": 2004,
+        "series": "Heroin",
+        "deaths_thousands": 1.9
+      },
+      {
+        "year": 2005,
+        "series": "Heroin",
+        "deaths_thousands": 2.0
+      },
+      {
+        "year": 2006,
+        "series": "Heroin",
+        "deaths_thousands": 2.1
+      },
+      {
+        "year": 2007,
+        "series": "Heroin",
+        "deaths_thousands": 2.4
+      },
+      {
+        "year": 2008,
+        "series": "Heroin",
+        "deaths_thousands": 3.0
+      },
+      {
+        "year": 2009,
+        "series": "Heroin",
+        "deaths_thousands": 3.3
+      },
+      {
+        "year": 2010,
+        "series": "Heroin",
+        "deaths_thousands": 3.0
+      },
+      {
+        "year": 2011,
+        "series": "Heroin",
+        "deaths_thousands": 4.4
+      },
+      {
+        "year": 2012,
+        "series": "Heroin",
+        "deaths_thousands": 6.0
+      },
+      {
+        "year": 2013,
+        "series": "Heroin",
+        "deaths_thousands": 8.3
+      },
+      {
+        "year": 2014,
+        "series": "Heroin",
+        "deaths_thousands": 10.6
+      },
+      {
+        "year": 1999,
+        "series": "Cocaine",
+        "deaths_thousands": 3.8
+      },
+      {
+        "year": 2000,
+        "series": "Cocaine",
+        "deaths_thousands": 3.5
+      },
+      {
+        "year": 2001,
+        "series": "Cocaine",
+        "deaths_thousands": 3.8
+      },
+      {
+        "year": 2002,
+        "series": "Cocaine",
+        "deaths_thousands": 4.6
+      },
+      {
+        "year": 2003,
+        "series": "Cocaine",
+        "deaths_thousands": 5.2
+      },
+      {
+        "year": 2004,
+        "series": "Cocaine",
+        "deaths_thousands": 5.4
+      },
+      {
+        "year": 2005,
+        "series": "Cocaine",
+        "deaths_thousands": 6.2
+      },
+      {
+        "year": 2006,
+        "series": "Cocaine",
+        "deaths_thousands": 7.5
+      },
+      {
+        "year": 2007,
+        "series": "Cocaine",
+        "deaths_thousands": 6.5
+      },
+      {
+        "year": 2008,
+        "series": "Cocaine",
+        "deaths_thousands": 5.1
+      },
+      {
+        "year": 2009,
+        "series": "Cocaine",
+        "deaths_thousands": 4.4
+      },
+      {
+        "year": 2010,
+        "series": "Cocaine",
+        "deaths_thousands": 4.2
+      },
+      {
+        "year": 2011,
+        "series": "Cocaine",
+        "deaths_thousands": 4.7
+      },
+      {
+        "year": 2012,
+        "series": "Cocaine",
+        "deaths_thousands": 4.4
+      },
+      {
+        "year": 2013,
+        "series": "Cocaine",
+        "deaths_thousands": 5.0
+      },
+      {
+        "year": 2014,
+        "series": "Cocaine",
+        "deaths_thousands": 5.4
+      },
+      {
+        "year": 1999,
+        "series": "Marijuana",
+        "deaths_thousands": 0
+      },
+      {
+        "year": 2000,
+        "series": "Marijuana",
+        "deaths_thousands": 0
+      },
+      {
+        "year": 2001,
+        "series": "Marijuana",
+        "deaths_thousands": 0
+      },
+      {
+        "year": 2002,
+        "series": "Marijuana",
+        "deaths_thousands": 0
+      },
+      {
+        "year": 2003,
+        "series": "Marijuana",
+        "deaths_thousands": 0
+      },
+      {
+        "year": 2004,
+        "series": "Marijuana",
+        "deaths_thousands": 0
+      },
+      {
+        "year": 2005,
+        "series": "Marijuana",
+        "deaths_thousands": 0
+      },
+      {
+        "year": 2006,
+        "series": "Marijuana",
+        "deaths_thousands": 0
+      },
+      {
+        "year": 2007,
+        "series": "Marijuana",
+        "deaths_thousands": 0
+      },
+      {
+        "year": 2008,
+        "series": "Marijuana",
+        "deaths_thousands": 0
+      },
+      {
+        "year": 2009,
+        "series": "Marijuana",
+        "deaths_thousands": 0
+      },
+      {
+        "year": 2010,
+        "series": "Marijuana",
+        "deaths_thousands": 0
+      },
+      {
+        "year": 2011,
+        "series": "Marijuana",
+        "deaths_thousands": 0
+      },
+      {
+        "year": 2012,
+        "series": "Marijuana",
+        "deaths_thousands": 0
+      },
+      {
+        "year": 2013,
+        "series": "Marijuana",
+        "deaths_thousands": 0
+      },
+      {
+        "year": 2014,
+        "series": "Marijuana",
+        "deaths_thousands": 0
+      }
+    ]
+  },
+  "mark": "line",
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          1999,
+          2014
+        ],
+        "zero": false,
+        "nice": false
+      },
+      "axis": {
+        "title": null,
+        "format": "d",
+        "values": [
+          1999,
+          2002,
+          2005,
+          2008,
+          2011,
+          2014
+        ],
+        "grid": false,
+        "labelOverlap": false
+      }
+    },
+    "y": {
+      "field": "deaths_thousands",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          -1.5,
+          25
+        ],
+        "nice": false
+      },
+      "axis": {
+        "title": null,
+        "values": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "format": ".0f",
+        "grid": true,
+        "gridOpacity": {
+          "condition": {
+            "test": "datum.value === 0",
+            "value": 0
+          },
+          "value": 1
+        }
+      }
+    },
+    "strokeDash": {
+      "field": "series",
+      "type": "nominal",
+      "sort": [
+        "Opioid pain relievers",
+        "Heroin",
+        "Cocaine",
+        "Marijuana"
+      ],
+      "scale": {
+        "domain": [
+          "Opioid pain relievers",
+          "Heroin",
+          "Cocaine",
+          "Marijuana"
+        ],
+        "range": [
+          "solid",
+          "dashed",
+          "longDashed",
+          "dotted"
+        ]
+      },
+      "legend": {
+        "title": null,
+        "labelLimit": 0
+      }
+    },
+    "order": {
+      "field": "year",
+      "type": "quantitative"
+    }
+  },
+  "config": {
+    "legend": {
+      "labelLimit": 0
+    }
+  }
+}

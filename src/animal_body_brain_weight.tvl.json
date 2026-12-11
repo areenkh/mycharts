@@ -1,0 +1,231 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Animal Body Weight vs. Brain Weight",
+  "description": "Body weight in kilograms and brain weight in grams for 24 animals. Most points cluster near zero. The Asian and African elephants are the two points farthest from the cluster.",
+  "usermeta": {
+    "dataSource": "https://tasks.illustrativemathematics.org/content-standards/SP/8/A/2/tasks/1520",
+    "preservedText": {
+      "title": "Animal Body Weight vs. Brain Weight",
+      "subtitle": [],
+      "footer": [
+        "Source: Illustrative Mathematics, Animal Brains."
+      ]
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "animal": "Mountain beaver",
+        "body_kg": 1.35,
+        "brain_g": 8.1,
+        "point_description": "Mountain beaver: body weight 1.35 kg, brain weight 8.1 g"
+      },
+      {
+        "animal": "Cow",
+        "body_kg": 465,
+        "brain_g": 423,
+        "point_description": "Cow: body weight 465 kg, brain weight 423 g"
+      },
+      {
+        "animal": "Grey wolf",
+        "body_kg": 36.33,
+        "brain_g": 119.5,
+        "point_description": "Grey wolf: body weight 36.33 kg, brain weight 119.5 g"
+      },
+      {
+        "animal": "Goat",
+        "body_kg": 27.66,
+        "brain_g": 115,
+        "point_description": "Goat: body weight 27.66 kg, brain weight 115 g"
+      },
+      {
+        "animal": "Guinea pig",
+        "body_kg": 1.04,
+        "brain_g": 5.5,
+        "point_description": "Guinea pig: body weight 1.04 kg, brain weight 5.5 g"
+      },
+      {
+        "animal": "Asian elephant",
+        "body_kg": 2547,
+        "brain_g": 4603,
+        "point_description": "Asian elephant: body weight 2547 kg, brain weight 4603 g"
+      },
+      {
+        "animal": "Donkey",
+        "body_kg": 187.1,
+        "brain_g": 419,
+        "point_description": "Donkey: body weight 187.1 kg, brain weight 419 g"
+      },
+      {
+        "animal": "Horse",
+        "body_kg": 521,
+        "brain_g": 655,
+        "point_description": "Horse: body weight 521 kg, brain weight 655 g"
+      },
+      {
+        "animal": "Potar monkey",
+        "body_kg": 10,
+        "brain_g": 115,
+        "point_description": "Potar monkey: body weight 10 kg, brain weight 115 g"
+      },
+      {
+        "animal": "Cat",
+        "body_kg": 3.3,
+        "brain_g": 25.6,
+        "point_description": "Cat: body weight 3.3 kg, brain weight 25.6 g"
+      },
+      {
+        "animal": "Giraffe",
+        "body_kg": 529,
+        "brain_g": 680,
+        "point_description": "Giraffe: body weight 529 kg, brain weight 680 g"
+      },
+      {
+        "animal": "Gorilla",
+        "body_kg": 207,
+        "brain_g": 406,
+        "point_description": "Gorilla: body weight 207 kg, brain weight 406 g"
+      },
+      {
+        "animal": "Human",
+        "body_kg": 62,
+        "brain_g": 1320,
+        "point_description": "Human: body weight 62 kg, brain weight 1320 g"
+      },
+      {
+        "animal": "African elephant",
+        "body_kg": 6654,
+        "brain_g": 5712,
+        "point_description": "African elephant: body weight 6654 kg, brain weight 5712 g"
+      },
+      {
+        "animal": "Rhesus monkey",
+        "body_kg": 6.8,
+        "brain_g": 179,
+        "point_description": "Rhesus monkey: body weight 6.8 kg, brain weight 179 g"
+      },
+      {
+        "animal": "Kangaroo",
+        "body_kg": 35,
+        "brain_g": 56,
+        "point_description": "Kangaroo: body weight 35 kg, brain weight 56 g"
+      },
+      {
+        "animal": "Golden hamster",
+        "body_kg": 0.12,
+        "brain_g": 1,
+        "point_description": "Golden hamster: body weight 0.12 kg, brain weight 1 g"
+      },
+      {
+        "animal": "Mouse",
+        "body_kg": 0.023,
+        "brain_g": 0.4,
+        "point_description": "Mouse: body weight 0.023 kg, brain weight 0.4 g"
+      },
+      {
+        "animal": "Rabbit",
+        "body_kg": 2.5,
+        "brain_g": 12.1,
+        "point_description": "Rabbit: body weight 2.5 kg, brain weight 12.1 g"
+      },
+      {
+        "animal": "Sheep",
+        "body_kg": 55.5,
+        "brain_g": 175,
+        "point_description": "Sheep: body weight 55.5 kg, brain weight 175 g"
+      },
+      {
+        "animal": "Jaguar",
+        "body_kg": 100,
+        "brain_g": 157,
+        "point_description": "Jaguar: body weight 100 kg, brain weight 157 g"
+      },
+      {
+        "animal": "Chimpanzee",
+        "body_kg": 52.16,
+        "brain_g": 440,
+        "point_description": "Chimpanzee: body weight 52.16 kg, brain weight 440 g"
+      },
+      {
+        "animal": "Mole",
+        "body_kg": 0.122,
+        "brain_g": 3,
+        "point_description": "Mole: body weight 0.122 kg, brain weight 3 g"
+      },
+      {
+        "animal": "Pig",
+        "body_kg": 192,
+        "brain_g": 180,
+        "point_description": "Pig: body weight 192 kg, brain weight 180 g"
+      }
+    ]
+  },
+  "mark": {
+    "type": "point",
+    "shape": "diamond",
+    "filled": true,
+    "color": "black",
+    "size": 100
+  },
+  "encoding": {
+    "x": {
+      "field": "body_kg",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          0,
+          7000
+        ],
+        "nice": false
+      },
+      "axis": {
+        "title": "Body Weight (kg)",
+        "values": [
+          0,
+          1000,
+          2000,
+          3000,
+          4000,
+          5000,
+          6000,
+          7000
+        ],
+        "tickCount": 8,
+        "format": "d",
+        "grid": false,
+        "labelOverlap": false
+      }
+    },
+    "y": {
+      "field": "brain_g",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          0,
+          6000
+        ],
+        "nice": false
+      },
+      "axis": {
+        "title": "Brain Weight (g)",
+        "values": [
+          0,
+          1000,
+          2000,
+          3000,
+          4000,
+          5000,
+          6000
+        ],
+        "tickCount": 7,
+        "format": "d",
+        "grid": true,
+        "labelOverlap": false
+      }
+    },
+    "description": {
+      "field": "point_description",
+      "type": "nominal"
+    }
+  }
+}

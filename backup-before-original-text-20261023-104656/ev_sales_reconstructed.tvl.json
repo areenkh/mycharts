@@ -1,0 +1,179 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": [
+      "Electric vehicles accounted for 14% of",
+      "global car sales in 2022"
+    ],
+    "subtitle": [
+      "Electric vehicles as % of global car sales",
+      "Guardian graphic. Source: IEA.",
+      "Note: electric vehicles refers to battery",
+      "electric vehicles and plug-in hybrid",
+      "electric vehicles"
+    ],
+    "anchor": "start",
+    "align": "left",
+    "limit": 0,
+    "subtitleLimit": 0,
+    "offset": 30
+  },
+  "description": "Approximate reconstruction of the supplied Guardian chart. Annual percentages are digitized from bar heights, not the original source dataset. 2010 is unresolved and represented as null.",
+  "usermeta": {
+    "dataStatus": "reconstructed_from_image; approximate",
+    "originalTitle": "Electric vehicles accounted for 14% of global car sales in 2022",
+    "originalSubtitle": "Electric vehicles as % of global car sales",
+    "originalCredit": "Guardian graphic. Source: IEA.",
+    "originalNote": "Note: electric vehicles refers to battery electric vehicles and plug-in hybrid electric vehicles",
+    "sourceGraphic": "https://interactive.guim.co.uk/uploader/embed/2023/11/9_global_ev_car_sales/giv-13425fwcd0Kc05977/",
+    "missingValues": {
+      "2010": "Below reliable image resolution; no numeric value supplied"
+    },
+    "layoutChange": "Source credit and note appear above the plot in the subtitle block; wording retained."
+  },
+  "data": {
+    "values": [
+      {
+        "year": 2010,
+        "ev_sales_percent": null,
+        "data_status": "below reliable image resolution"
+      },
+      {
+        "year": 2011,
+        "ev_sales_percent": 0.05,
+        "data_status": "approximate; reconstructed from image"
+      },
+      {
+        "year": 2012,
+        "ev_sales_percent": 0.15,
+        "data_status": "approximate; reconstructed from image"
+      },
+      {
+        "year": 2013,
+        "ev_sales_percent": 0.28,
+        "data_status": "approximate; reconstructed from image"
+      },
+      {
+        "year": 2014,
+        "ev_sales_percent": 0.41,
+        "data_status": "approximate; reconstructed from image"
+      },
+      {
+        "year": 2015,
+        "ev_sales_percent": 0.7,
+        "data_status": "approximate; reconstructed from image"
+      },
+      {
+        "year": 2016,
+        "ev_sales_percent": 0.9,
+        "data_status": "approximate; reconstructed from image"
+      },
+      {
+        "year": 2017,
+        "ev_sales_percent": 1.4,
+        "data_status": "approximate; reconstructed from image"
+      },
+      {
+        "year": 2018,
+        "ev_sales_percent": 2.3,
+        "data_status": "approximate; reconstructed from image"
+      },
+      {
+        "year": 2019,
+        "ev_sales_percent": 2.6,
+        "data_status": "approximate; reconstructed from image"
+      },
+      {
+        "year": 2020,
+        "ev_sales_percent": 4.2,
+        "data_status": "approximate; reconstructed from image"
+      },
+      {
+        "year": 2021,
+        "ev_sales_percent": 8.7,
+        "data_status": "approximate; reconstructed from image"
+      },
+      {
+        "year": 2022,
+        "ev_sales_percent": 14.0,
+        "data_status": "approximate; reconstructed from image"
+      }
+    ]
+  },
+  "mark": "bar",
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "ordinal",
+      "sort": "ascending",
+      "scale": {
+        "domain": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022
+        ]
+      },
+      "axis": {
+        "title": null,
+        "labelAngle": 0,
+        "grid": false
+      }
+    },
+    "y": {
+      "field": "ev_sales_percent",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          0,
+          15
+        ],
+        "nice": false,
+        "zero": true
+      },
+      "axis": {
+        "title": null,
+        "values": [
+          0,
+          3,
+          6,
+          9,
+          12,
+          15
+        ],
+        "tickCount": 6,
+        "format": ".0f",
+        "grid": true
+      }
+    },
+    "texture": {
+      "scale": {
+        "range": [
+          "solidGrayFill"
+        ]
+      }
+    }
+  },
+  "config": {
+    "title": {
+      "font": "Swell Braille",
+      "fontSize": 24,
+      "fontWeight": "normal",
+      "subtitleFont": "Swell Braille",
+      "subtitleFontSize": 24,
+      "subtitleFontWeight": "normal",
+      "subtitlePadding": 16,
+      "lineHeight": 38,
+      "subtitleLineHeight": 38
+    }
+  }
+}

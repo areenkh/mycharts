@@ -1,0 +1,283 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Average annual income and monthly rent",
+  "description": "Scatterplot of average annual income and average monthly rent in US dollars. Point coordinates are estimated from the supplied screenshot.",
+  "data": {
+    "values": [
+      {
+        "annual_income": 22750,
+        "monthly_rent": 740
+      },
+      {
+        "annual_income": 23700,
+        "monthly_rent": 680
+      },
+      {
+        "annual_income": 23800,
+        "monthly_rent": 710
+      },
+      {
+        "annual_income": 24450,
+        "monthly_rent": 810
+      },
+      {
+        "annual_income": 24500,
+        "monthly_rent": 745
+      },
+      {
+        "annual_income": 24700,
+        "monthly_rent": 715
+      },
+      {
+        "annual_income": 25100,
+        "monthly_rent": 825
+      },
+      {
+        "annual_income": 25300,
+        "monthly_rent": 795
+      },
+      {
+        "annual_income": 25450,
+        "monthly_rent": 835
+      },
+      {
+        "annual_income": 25450,
+        "monthly_rent": 810
+      },
+      {
+        "annual_income": 25950,
+        "monthly_rent": 1080
+      },
+      {
+        "annual_income": 26200,
+        "monthly_rent": 765
+      },
+      {
+        "annual_income": 26250,
+        "monthly_rent": 750
+      },
+      {
+        "annual_income": 26450,
+        "monthly_rent": 845
+      },
+      {
+        "annual_income": 26850,
+        "monthly_rent": 810
+      },
+      {
+        "annual_income": 26950,
+        "monthly_rent": 825
+      },
+      {
+        "annual_income": 27000,
+        "monthly_rent": 785
+      },
+      {
+        "annual_income": 27050,
+        "monthly_rent": 925
+      },
+      {
+        "annual_income": 27250,
+        "monthly_rent": 780
+      },
+      {
+        "annual_income": 27350,
+        "monthly_rent": 990
+      },
+      {
+        "annual_income": 27450,
+        "monthly_rent": 765
+      },
+      {
+        "annual_income": 27500,
+        "monthly_rent": 975
+      },
+      {
+        "annual_income": 27900,
+        "monthly_rent": 950
+      },
+      {
+        "annual_income": 28050,
+        "monthly_rent": 955
+      },
+      {
+        "annual_income": 28800,
+        "monthly_rent": 695
+      },
+      {
+        "annual_income": 28900,
+        "monthly_rent": 885
+      },
+      {
+        "annual_income": 29000,
+        "monthly_rent": 1015
+      },
+      {
+        "annual_income": 29100,
+        "monthly_rent": 800
+      },
+      {
+        "annual_income": 29350,
+        "monthly_rent": 945
+      },
+      {
+        "annual_income": 29450,
+        "monthly_rent": 1360
+      },
+      {
+        "annual_income": 29850,
+        "monthly_rent": 815
+      },
+      {
+        "annual_income": 30000,
+        "monthly_rent": 740
+      },
+      {
+        "annual_income": 30000,
+        "monthly_rent": 775
+      },
+      {
+        "annual_income": 30200,
+        "monthly_rent": 960
+      },
+      {
+        "annual_income": 30700,
+        "monthly_rent": 955
+      },
+      {
+        "annual_income": 30850,
+        "monthly_rent": 830
+      },
+      {
+        "annual_income": 31050,
+        "monthly_rent": 1195
+      },
+      {
+        "annual_income": 31550,
+        "monthly_rent": 1075
+      },
+      {
+        "annual_income": 32350,
+        "monthly_rent": 1120
+      },
+      {
+        "annual_income": 32350,
+        "monthly_rent": 775
+      },
+      {
+        "annual_income": 32400,
+        "monthly_rent": 1125
+      },
+      {
+        "annual_income": 32450,
+        "monthly_rent": 1505
+      },
+      {
+        "annual_income": 32550,
+        "monthly_rent": 1165
+      },
+      {
+        "annual_income": 32750,
+        "monthly_rent": 905
+      },
+      {
+        "annual_income": 32950,
+        "monthly_rent": 1200
+      },
+      {
+        "annual_income": 33150,
+        "monthly_rent": 1050
+      },
+      {
+        "annual_income": 34500,
+        "monthly_rent": 1175
+      },
+      {
+        "annual_income": 35100,
+        "monthly_rent": 1250
+      },
+      {
+        "annual_income": 35300,
+        "monthly_rent": 1125
+      },
+      {
+        "annual_income": 37150,
+        "monthly_rent": 1310
+      },
+      {
+        "annual_income": 43200,
+        "monthly_rent": 1425
+      }
+    ]
+  },
+  "mark": {
+    "type": "point",
+    "shape": "circle",
+    "filled": true,
+    "color": "black",
+    "size": 48
+  },
+  "encoding": {
+    "x": {
+      "field": "annual_income",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          21750,
+          44250
+        ],
+        "zero": false,
+        "nice": false
+      },
+      "axis": {
+        "title": "Average annual income (USD)",
+        "values": [
+          25000,
+          30000,
+          35000,
+          40000
+        ],
+        "tickCount": 7,
+        "format": "d",
+        "grid": false,
+        "labelOverlap": false
+      }
+    },
+    "y": {
+      "field": "monthly_rent",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          410,
+          1560
+        ],
+        "zero": false,
+        "nice": false
+      },
+      "axis": {
+        "title": "Average monthly rent (USD)",
+        "values": [
+          500,
+          750,
+          1000,
+          1250,
+          1500
+        ],
+        "tickCount": 5,
+        "format": "d",
+        "grid": true,
+        "labelOverlap": false
+      }
+    }
+  },
+  "usermeta": {
+    "dataStatus": "reconstructed_from_image; approximate",
+    "preservedText": {
+      "title": "Average annual income and monthly rent",
+      "subtitle": [
+        "Point values are approximate."
+      ],
+      "footer": []
+    }
+  }
+}

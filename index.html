@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>My tactile charts</title>
+    <style id="chart-print-page"></style>
+    <style>
+      @media print {
+        body.print-english-chart { margin: 0; print-color-adjust: exact; }
+        body.print-english-chart > :not(#chart) { display: none; }
+        body.print-english-chart #chart svg { display: block; }
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1 id="chart-title">My tactile charts</h1>
+
+    <label for="chart-select">Choose a chart:</label>
+    <select id="chart-select">
+      <option value="drive_thru">Drive-thru speed vs accuracy (approximate)</option>
+      <option value="ssi_youth" selected>Youth SSI outcomes (approximate)</option>
+      <option value="lunch">Free or reduced lunch</option>
+      <option value="aca">ACA financial assistance</option>
+      <option value="ev">Electric vehicle sales, 2010–2022</option>
+      <option value="infant_gdp">Infant Mortality and GDP per Capita</option>
+      <option value="crop_insurance">Federal crop insurance premiums and subsidies</option>
+      <option value="workforce_age">Older workers’ share of the labor force, 1980–2019</option>
+      <option value="food_waste">Where Food Waste Happens</option>
+      <option value="chipotle_calories">Calories in Chipotle meals (approximate)</option>
+      <option value="bills_payment">Adults able to pay monthly bills in full</option>
+      <option value="income_rent">Average annual income and monthly rent (approximate)</option>
+      <option value="donation_array">Political campaign donations (12%)</option>
+      <option value="us_women_majority">Since 1950, U.S. women have been in the majority (approximate)</option>
+      <option value="overdose_deaths">Overdose death rates in America (approximate)</option>
+      <option value="animal_body_brain_weight">Animal Body Weight vs. Brain Weight</option>
+      <option value="retirement">Retirement accounts by income and race</option>
+    </select>
+
+    <label for="label-select">Chart labels:</label>
+    <select id="label-select">
+      <option value="braille">Braille</option>
+      <option value="english">Large-print English</option>
+    </select>
+
+    <p id="status" role="status">Generating chart...</p>
+    <button id="download" disabled>
+      Download tactile SVG
+    </button>
+
+    <button id="print-english" type="button" hidden disabled>Print / Save as PDF</button>
+    <div id="chart"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

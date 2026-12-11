@@ -1,0 +1,139 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Speed Or Accuracy? It's Hard To Do Both In Fast Food Drive-Thrus",
+  "description": "QSR 2021 Drive-Thru Study, as shown in the supplied Chartr graphic. All coordinates are approximate readings from the screenshot, not exact survey observations. Ten U.S. fast-food chains; time is entry to exit, and errors are percent of orders.",
+  "width": 660,
+  "height": 500,
+  "data": {
+    "values": [
+      {
+        "Chain": "Taco Bell",
+        "Seconds": 268,
+        "Errors (%)": 13.3
+      },
+      {
+        "Chain": "Wendy's",
+        "Seconds": 341,
+        "Errors (%)": 14.7
+      },
+      {
+        "Chain": "McDonald's",
+        "Seconds": 311,
+        "Errors (%)": 8.8
+      },
+      {
+        "Chain": "KFC",
+        "Seconds": 272,
+        "Errors (%)": 7.7
+      },
+      {
+        "Chain": "Dunkin'",
+        "Seconds": 295,
+        "Errors (%)": 7.4
+      },
+      {
+        "Chain": "Starbucks",
+        "Seconds": 409,
+        "Errors (%)": 7.1
+      },
+      {
+        "Chain": "Carl's Jr/Hardee's",
+        "Seconds": 286,
+        "Errors (%)": 4.3
+      },
+      {
+        "Chain": "Arby's",
+        "Seconds": 374,
+        "Errors (%)": 4.8
+      },
+      {
+        "Chain": "Burger King",
+        "Seconds": 359,
+        "Errors (%)": 2.8
+      },
+      {
+        "Chain": "Chick-fil-A",
+        "Seconds": 540,
+        "Errors (%)": 0.0
+      }
+    ]
+  },
+  "mark": "point",
+  "encoding": {
+    "x": {
+      "field": "Seconds",
+      "type": "quantitative",
+      "scale": {
+        "zero": false,
+        "domain": [
+          120,
+          600
+        ],
+        "nice": false
+      },
+      "axis": {
+        "title": "Seconds per average drive-thru order [entry to exit]",
+        "grid": false,
+        "values": [
+          120,
+          180,
+          240,
+          300,
+          360,
+          420,
+          480,
+          540,
+          600
+        ],
+        "tickCount": 18
+      }
+    },
+    "y": {
+      "field": "Errors (%)",
+      "type": "quantitative",
+      "scale": {
+        "zero": true,
+        "domain": [
+          0,
+          16
+        ],
+        "nice": false
+      },
+      "axis": {
+        "title": "% of drive-thru orders with errors",
+        "grid": true,
+        "values": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16
+        ],
+        "labelExpr": "datum.value + '%'"
+      }
+    },
+    "description": {
+      "field": "Chain",
+      "type": "nominal"
+    }
+  },
+  "config": {
+    "point": {
+      "filled": true,
+      "size": 150,
+      "color": "black",
+      "clip": false
+    }
+  },
+  "usermeta": {
+    "preservedText": {
+      "title": "Speed Or Accuracy? It's Hard To Do Both In Fast Food Drive-Thrus",
+      "subtitle": [],
+      "footer": []
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "86.7% of people in ACA plans in 2026 received financial assistance.",
+  "description": "Share of qualified health plan enrollees receiving financial assistance through APTC and/or cost-sharing reductions. Source: supplied USAFacts CSV and chart, crediting CMS & ASPE and the US Census Bureau.",
+  "data": {
+    "values": [
+      {
+        "status": "Receiving financial assistance",
+        "share": 0.8674430609151583
+      },
+      {
+        "status": "Not receiving assistance",
+        "share": 0.13255693908484165
+      }
+    ]
+  },
+  "mark": "arc",
+  "width": 500,
+  "height": 500,
+  "encoding": {
+    "theta": {
+      "field": "share",
+      "type": "quantitative"
+    },
+    "texture": {
+      "field": "status",
+      "type": "nominal",
+      "scale": {
+        "range": ["solidGrayFill", "diagonalLeftFill"]
+      },
+      "legend": {
+        "title": "Financial assistance"
+      }
+    }
+  }
+}
