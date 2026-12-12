@@ -116,11 +116,17 @@ function plotBounds(plot) {
 }
 
 // Add outside percentage labels in the app after TVL renders the pie.
-async function addSliceLabels(svg, labels, translate) {
+async function addSliceLabels(svg, spec, translate) {
+  const setting = spec.usermeta?.slicePercentLabels;
+  const labels = setting === true
+    ? spec.data.values.map(({ category, percent, slice_order }) => ({
+        status: category, text: `${percent}%`, share: percent / 100, order: slice_order
+      }))
+    : setting;
   if (!labels?.length) return;
   const paths = [...svg.querySelectorAll('.role-mark path')];
   const bounds = paths.map(path => path.getBBox());
-  const radius = Math.max(...bounds.map(b => Math.max(b.width, b.height))) / 2;
+  const radius = Math.max(...bounds.map(b => b.x + b.width));
   let cumulative = 0;
   for (const label of [...labels].sort((a, b) => a.order - b.order)) {
     const path = paths.find(p => p.getAttribute('aria-label') === label.status);
@@ -128,7 +134,9 @@ async function addSliceLabels(svg, labels, translate) {
     const angle = (cumulative + label.share / 2) * 2 * Math.PI;
     cumulative += label.share;
     // Keep Braille clear of the texture and connect it to the slice midpoint.
-    const direction = Math.sin(angle) >= 0 ? 1 : -1;
+    // Route the two smallest food waste labels to opposite sides of noon.
+    const direction = setting === true && label.order === labels.length - 1
+      ? 1 : Math.sign(Math.sin(angle));
     const startX = Math.sin(angle) * (radius + 8);
     const startY = -Math.cos(angle) * (radius + 8);
     const endX = Math.sin(angle) * (radius + 48);
@@ -174,10 +182,10 @@ export async function preserveChartText(svg, spec, displayTitle) {
   const translate = await translator();
   try {
     let top = vy + 40;
-    for (const original of [displayTitle, ...(content.subtitle || [])]) {
+    for (const original of [displayTitle, ...(content.subtitle || [])].filter(Boolean)) {
       top = wrappedBlock(header, await translate.text(original), original, width - 80, top) + 12;
     }
-    await addSliceLabels(svg, spec.usermeta?.slicePercentLabels, translate);
+    await addSliceLabels(svg, spec, translate);
     await addCalorieCallouts(svg, spec.usermeta?.calorieCallouts, translate);
     if (spec.usermeta?.barValueLabels) {
       const bars = [...svg.querySelectorAll('.role-mark path')];
@@ -213,7 +221,7 @@ export async function preserveChartText(svg, spec, displayTitle) {
     svg.setAttribute('width', String(oldWidth * (right - left) / width));
     svg.setAttribute('height', String(oldHeight * (bottom - vy) / height));
     const title = document.createElementNS(NS, 'title');
-    title.textContent = content.title;
+    title.textContent = content.title || spec.description;
     svg.prepend(title);
   } finally {
     translate.close();

@@ -1,6 +1,5 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "title": "Average annual income and monthly rent",
   "description": "Scatterplot of average annual income and average monthly rent in US dollars. Point coordinates are estimated from the supplied screenshot.",
   "data": {
     "values": [
@@ -255,7 +254,7 @@
         "nice": false
       },
       "axis": {
-        "title": "Average monthly rent (USD)",
+        "title": "x Average monthly rent (USD)",
         "values": [
           500,
           750,
@@ -273,10 +272,7 @@
   "usermeta": {
     "dataStatus": "reconstructed_from_image; approximate",
     "preservedText": {
-      "title": "Average annual income and monthly rent",
-      "subtitle": [
-        "Point values are approximate."
-      ],
+      "subtitle": [],
       "footer": []
     }
   }

@@ -58,6 +58,10 @@ let currentSvg = null;
 let currentFilename = '';
 
 function pruneAxes(svg, key) {
+  if (key === 'lunch') {
+    // Keep both titles during tactile layout so the y-axis title is positioned correctly.
+    svg.querySelectorAll('.role-axis[aria-label^="X-axis"] .role-axis-title').forEach(title => title.remove());
+  }
   if (key === 'donation_array') {
     svg.querySelectorAll('.role-axis').forEach(axis => axis.remove());
   }
@@ -85,7 +89,8 @@ async function generateChart() {
   try {
     if (!example) throw new Error('Unknown chart selection.');
     const title = example.spec.usermeta.preservedText.title;
-    const displayTitle = key === 'chipotle_calories' ? title : `x ${title}`;
+    const displayTitle = !title ? '' : key === 'chipotle_calories' ? title : `x ${title}`;
+    heading.hidden = !displayTitle;
     heading.textContent = displayTitle;
     const renderSpec = JSON.parse(JSON.stringify(example.spec));
     // Lay out original text after Braille translation so its full width is measured.

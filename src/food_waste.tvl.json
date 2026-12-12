@@ -5,37 +5,37 @@
   "data": {
     "values": [
       {
-        "category": "Households (37 percent)",
+        "category": "Households",
         "percent": 37,
         "slice_order": 0
       },
       {
-        "category": "Farms (21 percent)",
+        "category": "Farms",
         "percent": 21,
         "slice_order": 1
       },
       {
-        "category": "Manufacturers (14 percent)",
+        "category": "Manufacturers",
         "percent": 14,
         "slice_order": 2
       },
       {
-        "category": "Grocery stores and retailers (12 percent)",
+        "category": "Grocery stores and retailers",
         "percent": 12,
         "slice_order": 3
       },
       {
-        "category": "Restaurants (10 percent)",
+        "category": "Restaurants",
         "percent": 10,
         "slice_order": 4
       },
       {
-        "category": "Health care, military, and other institutions (5 percent)",
+        "category": "Health care, military, and other institutions",
         "percent": 5,
         "slice_order": 5
       },
       {
-        "category": "Other (1 percent)",
+        "category": "Other",
         "percent": 1,
         "slice_order": 6
       }
@@ -54,13 +54,13 @@
       "type": "nominal",
       "scale": {
         "domain": [
-          "Households (37 percent)",
-          "Farms (21 percent)",
-          "Manufacturers (14 percent)",
-          "Grocery stores and retailers (12 percent)",
-          "Restaurants (10 percent)",
-          "Health care, military, and other institutions (5 percent)",
-          "Other (1 percent)"
+          "Households",
+          "Farms",
+          "Manufacturers",
+          "Grocery stores and retailers",
+          "Restaurants",
+          "Health care, military, and other institutions",
+          "Other"
         ],
         "range": [
           "solidGrayFill",
@@ -95,6 +95,7 @@
     }
   },
   "usermeta": {
+    "slicePercentLabels": true,
     "preservedText": {
       "title": "Where Food Waste Happens",
       "subtitle": [
