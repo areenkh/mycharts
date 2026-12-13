@@ -164,17 +164,25 @@ export async function makeEnglishChart(braille, elaboratedSpec, key, pruneAxes) 
       }
     }
 
-    for (const block of plot.querySelectorAll('[data-calorie-callout-width]')) {
+    for (const block of plot.querySelectorAll('[data-callout-width]')) {
       const first = block.querySelector('text');
       const top = block.getBBox().y + block.transform.baseVal.getItem(0).matrix.f;
       block.replaceChildren(first);
-      wrapAtAnchor(first, block.getAttribute('data-original-text'), Number(block.getAttribute('data-calorie-callout-width')));
+      wrapAtAnchor(first, block.getAttribute('data-original-text'), Number(block.getAttribute('data-callout-width')));
       const bounds = block.getBBox();
-      const bottom = block.getAttribute('data-calorie-callout-bottom');
+      const bottom = block.getAttribute('data-callout-bottom');
       const offset = bottom === null ? top - bounds.y : Number(bottom) - bounds.y - bounds.height;
       block.setAttribute('transform', `translate(0,${offset})`);
     }
 
+    if (key === 'chipotle_calories') {
+      // English and Braille wrap differently. Clear the header after reflow.
+      const notes = [...plot.querySelectorAll('[data-callout-width]')];
+      const gap = Math.min(...notes.map(n => n.getBoundingClientRect().top))
+        - header.getBoundingClientRect().bottom;
+      if (gap < 28) shiftPlot.setTranslate(0, shiftPlot.matrix.f +
+        (28 - gap) / Math.abs(plot.getScreenCTM().d));
+    }
     const annotations = 'text[data-drive-thru-label], text[data-slice-label], text[data-bar-value], text[aria-label="GNQ"]';
     for (const node of english.querySelectorAll(annotations)) {
       const original = node.getAttribute('aria-label');

@@ -1,11 +1,11 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "title": "Animal Body Weight vs. Brain Weight",
-  "description": "Body weight in kilograms and brain weight in grams for 24 animals. Most points cluster near zero. The Asian and African elephants are the two points farthest from the cluster.",
+  "title": "Animal Body Weight vs. Brain Weight, no elephants",
+  "description": "Animal body weight versus brain weight, excluding elephants. One unlabeled point near (1, 463) is estimated from the reference image.",
   "usermeta": {
     "dataSource": "https://tasks.illustrativemathematics.org/content-standards/SP/8/A/2/tasks/1520",
     "preservedText": {
-      "title": "Animal Body Weight vs. Brain Weight",
+      "title": "Animal Body Weight vs. Brain Weight, no elephants",
       "subtitle": [],
       "footer": [
         "Source: Illustrative Mathematics, Animal Brains."
@@ -43,12 +43,6 @@
         "body_kg": 1.04,
         "brain_g": 5.5,
         "point_description": "Guinea pig: body weight 1.04 kg, brain weight 5.5 g"
-      },
-      {
-        "animal": "Asian elephant",
-        "body_kg": 2547,
-        "brain_g": 4603,
-        "point_description": "Asian elephant: body weight 2547 kg, brain weight 4603 g"
       },
       {
         "animal": "Donkey",
@@ -91,12 +85,6 @@
         "body_kg": 62,
         "brain_g": 1320,
         "point_description": "Human: body weight 62 kg, brain weight 1320 g"
-      },
-      {
-        "animal": "African elephant",
-        "body_kg": 6654,
-        "brain_g": 5712,
-        "point_description": "African elephant: body weight 6654 kg, brain weight 5712 g"
       },
       {
         "animal": "Rhesus monkey",
@@ -157,6 +145,12 @@
         "body_kg": 192,
         "brain_g": 180,
         "point_description": "Pig: body weight 192 kg, brain weight 180 g"
+      },
+      {
+        "body_kg": 1,
+        "brain_g": 463,
+        "estimated": true,
+        "point_description": "Unidentified point estimated from reference image: body weight about 1 kg, brain weight about 463 g"
       }
     ]
   },
@@ -174,26 +168,26 @@
       "scale": {
         "domain": [
           0,
-          7000
+          600
         ],
         "nice": false
       },
       "axis": {
-        "title": "Body Weight (kg)",
+        "title": "Body Weight",
         "values": [
           0,
-          1000,
-          2000,
-          3000,
-          4000,
-          5000,
-          6000,
-          7000
+          100,
+          200,
+          300,
+          400,
+          500,
+          600
         ],
-        "tickCount": 8,
+        "tickCount": 7,
         "format": "d",
         "grid": false,
-        "labelOverlap": false
+        "labelOverlap": false,
+        "staggerLabels": true
       }
     },
     "y": {
@@ -202,22 +196,23 @@
       "scale": {
         "domain": [
           0,
-          6000
+          1400
         ],
         "nice": false
       },
       "axis": {
-        "title": "Brain Weight (g)",
+        "title": "Brain Weight",
         "values": [
           0,
+          200,
+          400,
+          600,
+          800,
           1000,
-          2000,
-          3000,
-          4000,
-          5000,
-          6000
+          1200,
+          1400
         ],
-        "tickCount": 7,
+        "tickCount": 8,
         "format": "d",
         "grid": true,
         "labelOverlap": false

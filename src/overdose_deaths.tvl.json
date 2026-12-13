@@ -1,101 +1,100 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "title": "Overdose death rates in America",
+  "title": "OVERDOSE DEATH RATES IN AMERICA",
   "description": "Approximate reconstruction of the supplied Business Insider graphic. The vertical scale shows deaths in thousands. The marijuana series is shown at zero in the source graphic.",
   "usermeta": {
     "dataStatus": "reconstructed_from_image; approximate",
     "preservedText": {
-      "title": "Overdose death rates in America",
-      "subtitle": [
-        "Deaths in thousands, 1999 to 2014 (approximate).",
-        "All underlying causes of death."
-      ],
+      "title": "x OVERDOSE DEATH RATES IN AMERICA",
+      "subtitle": [],
       "footer": [
         "Includes deaths from unintentional drug poisoning, suicide drug poisoning, homicide drug poisoning or drug poisoning of undetermined intent.",
         "Graphic: Business Insider. Sources credited: wonder.cdc.gov and drugabuse.gov."
-      ]
+      ],
+      "legendNote": "All underlying causes of death*",
+      "footnote": "*Includes deaths from unintentional drug poisoning, suicide drug poisoning, homicide drug poisoning or drug poisoning of undetermined intent."
     }
   },
   "data": {
     "values": [
       {
         "year": 1999,
-        "series": "Opioid pain relievers",
+        "series": "Opioid Pain Relievers",
         "deaths_thousands": 4.0
       },
       {
         "year": 2000,
-        "series": "Opioid pain relievers",
+        "series": "Opioid Pain Relievers",
         "deaths_thousands": 4.4
       },
       {
         "year": 2001,
-        "series": "Opioid pain relievers",
+        "series": "Opioid Pain Relievers",
         "deaths_thousands": 5.5
       },
       {
         "year": 2002,
-        "series": "Opioid pain relievers",
+        "series": "Opioid Pain Relievers",
         "deaths_thousands": 7.5
       },
       {
         "year": 2003,
-        "series": "Opioid pain relievers",
+        "series": "Opioid Pain Relievers",
         "deaths_thousands": 8.5
       },
       {
         "year": 2004,
-        "series": "Opioid pain relievers",
+        "series": "Opioid Pain Relievers",
         "deaths_thousands": 9.9
       },
       {
         "year": 2005,
-        "series": "Opioid pain relievers",
+        "series": "Opioid Pain Relievers",
         "deaths_thousands": 10.9
       },
       {
         "year": 2006,
-        "series": "Opioid pain relievers",
+        "series": "Opioid Pain Relievers",
         "deaths_thousands": 13.7
       },
       {
         "year": 2007,
-        "series": "Opioid pain relievers",
+        "series": "Opioid Pain Relievers",
         "deaths_thousands": 14.4
       },
       {
         "year": 2008,
-        "series": "Opioid pain relievers",
+        "series": "Opioid Pain Relievers",
         "deaths_thousands": 14.8
       },
       {
         "year": 2009,
-        "series": "Opioid pain relievers",
+        "series": "Opioid Pain Relievers",
         "deaths_thousands": 15.6
       },
       {
         "year": 2010,
-        "series": "Opioid pain relievers",
+        "series": "Opioid Pain Relievers",
         "deaths_thousands": 16.6
       },
       {
         "year": 2011,
-        "series": "Opioid pain relievers",
+        "series": "Opioid Pain Relievers",
         "deaths_thousands": 16.9
       },
       {
         "year": 2012,
-        "series": "Opioid pain relievers",
+        "series": "Opioid Pain Relievers",
         "deaths_thousands": 16.0
       },
       {
         "year": 2013,
-        "series": "Opioid pain relievers",
+        "series": "Opioid Pain Relievers",
         "deaths_thousands": 16.3
       },
       {
         "year": 2014,
-        "series": "Opioid pain relievers",
+        "series": "Opioid Pain Relievers",
         "deaths_thousands": 17.1
       },
       {
@@ -358,14 +357,27 @@
         "format": "d",
         "values": [
           1999,
+          2000,
+          2001,
           2002,
+          2003,
+          2004,
           2005,
+          2006,
+          2007,
           2008,
+          2009,
+          2010,
           2011,
+          2012,
+          2013,
           2014
         ],
         "grid": false,
-        "labelOverlap": false
+        "labelOverlap": false,
+        "tickCount": 16,
+        "staggerLabels": true,
+        "labelExpr": "\"’\" + slice(format(datum.value, \"d\"), 2)"
       }
     },
     "y": {
@@ -396,21 +408,23 @@
             "value": 0
           },
           "value": 1
-        }
+        },
+        "labelExpr": "datum.value === 0 ? '0' : datum.value + 'k'",
+        "labelOverlap": false
       }
     },
     "strokeDash": {
       "field": "series",
       "type": "nominal",
       "sort": [
-        "Opioid pain relievers",
+        "Opioid Pain Relievers",
         "Heroin",
         "Cocaine",
         "Marijuana"
       ],
       "scale": {
         "domain": [
-          "Opioid pain relievers",
+          "Opioid Pain Relievers",
           "Heroin",
           "Cocaine",
           "Marijuana"
@@ -424,7 +438,8 @@
       },
       "legend": {
         "title": null,
-        "labelLimit": 0
+        "labelLimit": 0,
+        "offset": 150
       }
     },
     "order": {

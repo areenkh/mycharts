@@ -7,14 +7,22 @@
     "preservedText": {
       "title": "Since 1950, U.S. women have been in the majority",
       "subtitle": [
-        "Excess women per 100 men, 1820 to 2010 (approximate).",
-        "The country skewed most male in 1910, when the census counted 94 women for every 100 men.",
-        "Female majority peaked in 1980, with 106 women for every 100 men."
+        "6 excess women per 100 men"
       ],
       "footer": [
         "Source: IPUMS NHGIS, University of Minnesota."
       ]
-    }
+    },
+    "yearCallouts": [
+      {
+        "year": 1910,
+        "text": "The country skewed most male in 1910, when the census counted 94 women for every 100 men."
+      },
+      {
+        "year": 1980,
+        "text": "Female majority peaked in 1980, with 106 women for every 100 men."
+      }
+    ]
   },
   "data": {
     "values": [
@@ -164,5 +172,7 @@
         ]
       }
     }
-  }
+  },
+  "height": 900,
+  "width": 1700
 }

@@ -69,23 +69,81 @@ async function addCalorieCallouts(svg, callouts, translate) {
   const group = bars[0].parentNode;
   const area = group.getBBox();
   const reference = Number(group.querySelector('line[aria-label="2,000-calorie reference"]').getAttribute('x1'));
+  // Split the two peak notes between their anchors, above the axis title.
+  const target = calories => bars.find(node => node.getAttribute('aria-label')
+    ?.startsWith(`${calories.toLocaleString('en-US')} calories:`)).getBBox();
+  const middle = (target(1050).x + target(1450).x) / 2;
+  const title = svg.querySelector('.role-axis-title text');
+  const top = title ? (title.getBoundingClientRect().top - group.getScreenCTM().f)
+    / group.getScreenCTM().d : area.y;
+  const ceiling = Math.min(area.y - 150, top - 60);
+  const tail = Math.min(...bars.map(node => node.getBBox())
+    .filter(box => box.x > reference).map(box => box.y)) - 22;
   for (const { calories, position, text } of callouts) {
-    const bar = bars.find(node => node.getAttribute('aria-label')?.startsWith(`${calories.toLocaleString('en-US')} calories:`));
-    const left = position === 'above-bars' ? bar.getBBox().x : reference + 16;
-    const right = position === 'above-bars' ? reference - 16 : area.x + area.width;
+    const peak = position === 'above-bars';
+    const bar = target(calories);
+    const first = bar.x < middle;
+    const left = peak ? (first ? area.x : middle + 16) : reference + 16;
+    const right = peak && first ? middle - 16 : area.x + area.width;
     const width = right - left;
-    const top = area.y + (position === 'reference-bottom' ? area.height * 0.70 : 0);
-    wrappedBlock(group, await translate.text(text), text, width, top, left);
+    if (peak) {
+      const line = document.createElementNS(NS, 'line');
+      const x = bar.x + bar.width / 2;
+      for (const [key, value] of Object.entries({x1:x, x2:x, y1:ceiling+12, y2:bar.y-10, stroke:'black', 'stroke-width':2})) {
+        line.setAttribute(key, value);
+      }
+      group.appendChild(line);
+    }
+    wrappedBlock(group, await translate.text(text), text, width, 0, left);
     const block = group.lastElementChild;
-    block.setAttribute('data-calorie-callout-width', String(width));
+    block.setAttribute('data-callout-width', width);
+    block.setAttribute('paint-order', 'stroke fill');
+    block.setAttribute('stroke', 'white');
+    block.setAttribute('stroke-width', '8');
+    block.setAttribute('stroke-linejoin', 'round');
+    const bottom = peak ? ceiling : position === 'reference-bottom' ? tail : null;
+    if (bottom !== null) block.setAttribute('data-callout-bottom', bottom);
     const bounds = block.getBBox();
-    const bottom = position === 'above-bars' && calories > 1050
-      ? Math.min(...bars.map(node => node.getBBox())
-          .filter(box => box.x + box.width > left && box.x < right).map(box => box.y)) - 12
-      : null;
-    if (bottom !== null) block.setAttribute('data-calorie-callout-bottom', String(bottom));
-    const offset = bottom === null ? top - bounds.y : bottom - bounds.y - bounds.height;
+    const offset = (bottom === null ? area.y - 40 : bottom - bounds.height) - bounds.y;
     block.setAttribute('transform', `translate(0,${offset})`);
+  }
+}
+
+async function addYearCallouts(svg, spec, translate) {
+  const notes = spec.usermeta?.yearCallouts;
+  if (!notes) return;
+  const bars = [...svg.querySelectorAll('.mark-rect.role-mark path')]
+    .map(bar => bar.getBBox()).sort((a, b) => a.x - b.x);
+  const rows = [...spec.data.values].sort((a, b) => a.year - b.year);
+  const group = svg.querySelector('.mark-rect.role-mark');
+  const split = bars[rows.findIndex(row => row.excess_women_per_100_men > 0)].x;
+  for (const { year, text } of notes) {
+    const index = rows.findIndex(row => row.year === year);
+    const bar = bars[index];
+    const above = rows[index].excess_women_per_100_men < 0;
+    const x = bar.x + bar.width / 2;
+    const zero = above ? bar.y : bar.y + bar.height;
+    const sign = above ? -1 : 1;
+    const left = above ? bars[0].x + 20 : split + 20;
+    const right = above ? split - 24 : bars.at(-1).x + bars.at(-1).width - 16;
+    const arrow = document.createElementNS(NS, 'path');
+    arrow.setAttribute('d', `M${x},${zero + sign*60}v${-sign*48} m-10,${sign*14} l10,${-sign*14} l10,${sign*14}`);
+    arrow.setAttribute('stroke', 'black');
+    arrow.setAttribute('stroke-width', '3');
+    arrow.setAttribute('fill', 'none');
+    arrow.setAttribute('aria-hidden', 'true');
+    group.appendChild(arrow);
+    wrappedBlock(group, await translate.text(text), text, right - left, 0, left);
+    const block = group.lastElementChild;
+    block.setAttribute('data-callout-width', right - left);
+    block.setAttribute('paint-order', 'stroke fill');
+    block.setAttribute('stroke', 'white');
+    block.setAttribute('stroke-width', '8');
+    block.setAttribute('stroke-linejoin', 'round');
+    const edge = zero + sign * 80;
+    if (above) block.setAttribute('data-callout-bottom', edge);
+    const box = block.getBBox();
+    block.setAttribute('transform', `translate(0,${edge - box.y - (above ? box.height : 0)})`);
   }
 }
 
@@ -186,6 +244,7 @@ export async function preserveChartText(svg, spec, displayTitle) {
       top = wrappedBlock(header, await translate.text(original), original, width - 80, top) + 12;
     }
     await addSliceLabels(svg, spec, translate);
+    await addYearCallouts(svg, spec, translate);
     await addCalorieCallouts(svg, spec.usermeta?.calorieCallouts, translate);
     if (spec.usermeta?.barValueLabels) {
       const bars = [...svg.querySelectorAll('.role-mark path')];
@@ -201,6 +260,20 @@ export async function preserveChartText(svg, spec, displayTitle) {
         if (bar.hasAttribute('transform')) label.setAttribute('transform', bar.getAttribute('transform'));
         label.setAttribute('data-bar-value', String(item.dollars));
       }
+    }
+    if (content.legendNote) {
+      const legend = plot.querySelector('.role-legend');
+      const bottom = legend.getBoundingClientRect().bottom;
+      const y = (bottom - plot.getScreenCTM().f) / plot.getScreenCTM().d;
+      const addNote = async (text, top) => {
+        wrappedBlock(plot, await translate.text(text), text, width - 80, 0);
+        const block = plot.lastElementChild;
+        block.setAttribute('data-callout-width', width - 80);
+        block.setAttribute('transform', `translate(0,${top - block.getBBox().y})`);
+      };
+      await addNote(content.legendNote, y + 28);
+      const area = plotBounds(plot);
+      if (content.footnote) await addNote(content.footnote, area.y + area.height + 42);
     }
     const headerBounds = header.getBBox();
     const bounds = plotBounds(plot);

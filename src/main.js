@@ -89,7 +89,7 @@ async function generateChart() {
   try {
     if (!example) throw new Error('Unknown chart selection.');
     const title = example.spec.usermeta.preservedText.title;
-    const displayTitle = !title ? '' : key === 'chipotle_calories' ? title : `x ${title}`;
+    const displayTitle = !title ? '' : ['chipotle_calories', 'overdose_deaths'].includes(key) ? title : `x ${title}`;
     heading.hidden = !displayTitle;
     heading.textContent = displayTitle;
     const renderSpec = JSON.parse(JSON.stringify(example.spec));

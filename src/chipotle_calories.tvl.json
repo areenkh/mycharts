@@ -341,7 +341,7 @@
         "nice": false
       },
       "axis": {
-        "title": "Percent of meals",
+        "title": "% of meals",
         "values": [
           0,
           1,
@@ -349,8 +349,7 @@
           3,
           4,
           5,
-          6,
-          7
+          6
         ],
         "format": "d",
         "grid": true
@@ -371,7 +370,7 @@
   "usermeta": {
     "dataStatus": "reconstructed_from_image; approximate",
     "preservedText": {
-      "title": "At Chipotle, How Many Calories Do People Really Eat?",
+      "title": "x At Chipotle, How Many Calories Do People Really Eat?",
       "subtitle": [
         "Most meals have more than 1,000 calories and almost a full day’s worth of sodium."
       ],
