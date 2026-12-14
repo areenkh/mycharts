@@ -79,8 +79,10 @@ async function generateChart() {
   labelSelector.disabled = true;
   selector.disabled = true;
   download.disabled = true;
-  printEnglish.hidden = !english;
-  printEnglish.disabled = true;
+  if (printEnglish) {
+    printEnglish.hidden = !english;
+    printEnglish.disabled = true;
+  }
   document.body.classList.remove('print-english-chart');
   printPage.textContent = '';
   currentSvg = null;
@@ -112,7 +114,7 @@ async function generateChart() {
       const height = Math.max(LETTER_HEIGHT_PX, Math.ceil(currentSvg.height.baseVal.value + 2 * PRINT_MARGIN_PX));
       printPage.textContent = `@page { size: ${width}px ${height}px; margin: ${PRINT_MARGIN_PX}px; }`;
       document.body.classList.add('print-english-chart');
-      printEnglish.disabled = false;
+      if (printEnglish) printEnglish.disabled = false;
     }
     currentFilename = english ? example.filename.replace(/\.svg$/, '-large-print-english.svg') : example.filename;
     download.textContent = english ? 'Download large-print English SVG' : 'Download tactile SVG';
@@ -128,7 +130,7 @@ async function generateChart() {
 }
 selector.addEventListener('change', generateChart);
 labelSelector.addEventListener('change', generateChart);
-printEnglish.addEventListener('click', () => window.print());
+printEnglish?.addEventListener('click', () => window.print());
 download.addEventListener('click', () => {
   if (!currentSvg) return;
   const blob = new Blob([new XMLSerializer().serializeToString(currentSvg)], { type: 'image/svg+xml' });
